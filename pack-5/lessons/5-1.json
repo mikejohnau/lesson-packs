@@ -1,0 +1,68 @@
+{
+  "id": "5-1",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-1.jpg",
+  "title": "The Head Shape",
+  "objective": "Construct the basic head shape from simple forms before placing any facial features.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "5-1-1",
+      "title": "Why faces are hard",
+      "instruction": "The human face is the most analysed image in the human brain. We've been reading faces since birth — which means we notice the tiniest errors instantly. A slightly-off nose on a landscape goes unnoticed. A slightly-off nose on a face looks wrong to everyone. The solution is the same as with any complex subject: break it into simple, manageable shapes and get the proportions right before adding any detail.",
+      "tip": "Every mistake in a face drawing can be traced back to either a proportion error or a shape error. Fix those two things and the face fixes itself.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "5-1-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 6px, Smoothing 20%, Opacity 40%. Light construction lines for this whole lesson.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-1-3",
+      "title": "The Loomis ball",
+      "instruction": "The most widely used head construction method starts with a sphere — sometimes called the Loomis ball after illustrator Andrew Loomis. Draw a large circle in the centre of your canvas using Snap to Shape. This ball represents the cranium — the top, back, and sides of the skull. The face attaches to the front of it.",
+      "frescoHint": "Draw large circle → hold stylus still at end → Snap to Shape",
+      "tip": "The ball is deliberately too round — real skulls are flatter at the back. But as a construction tool it works perfectly, and you'll refine it later.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "5-1-4",
+      "title": "Flatten the sides",
+      "instruction": "Slice off the sides of the ball with two light vertical lines — imagine cutting a grapefruit slightly off-centre on both sides. The distance between these cuts is the width of the face at the temples. This flattened version of the ball is closer to the actual shape of the cranium than a perfect sphere.",
+      "tip": "The side planes of the head are often underdrawn — artists tend to make heads too round. The flat sides are what give a head its solid, three-dimensional feel.",
+      "icon": "square-outline"
+    },
+    {
+      "id": "5-1-5",
+      "title": "Add the centre line and brow line",
+      "instruction": "Draw a vertical line down the centre of the ball — this is the facial centre line, and every feature you place must be symmetrical around it. Then draw a horizontal line across the ball roughly halfway down — this is the brow line. The eyes sit just below this line. These two lines are your grid for placing all features.",
+      "tip": "The centre line and brow line work even when the head is turned at an angle — they wrap around the surface of the ball. Getting these right is the whole game.",
+      "icon": "add-outline"
+    },
+    {
+      "id": "5-1-6",
+      "title": "Add the jaw",
+      "instruction": "From the bottom of each side-plane cut, draw lines curving down and inward to meet at a chin point below the ball. The jaw is roughly triangular — wider at the cheekbones, narrowing to the chin. The chin sits about one ball-radius below the bottom of the ball. This is the face plane — the area where all the features live.",
+      "tip": "Jaw shapes vary enormously between people: square jaws, round jaws, pointed chins, soft chins. For now, draw a generic slightly-pointed jaw. You'll customise later.",
+      "icon": "person-outline"
+    },
+    {
+      "id": "5-1-7",
+      "title": "Find the feature zones",
+      "instruction": "The face plane (from brow to chin) divides into three roughly equal thirds:\n\n1. Hairline to brow — forehead\n2. Brow to base of nose — mid face\n3. Base of nose to chin — lower face\n\nLightly mark these three zones with horizontal lines. The eyes sit at the brow-line. The nose base sits at the 2/3 mark. The mouth sits between the nose base and the chin.",
+      "tip": "These three thirds are averages — real faces vary. But they're accurate enough to construct a believable face, and you can adjust proportions later once the basic structure is in place.",
+      "icon": "reorder-three-outline"
+    },
+    {
+      "id": "5-1-8",
+      "title": "Practise five head shapes",
+      "instruction": "Draw five more head constructions on the same canvas — each one slightly different. Vary the jaw shape (rounder, squarer, narrower), the cranium size, and the face length. Keep all the construction elements: ball, side planes, centre line, brow line, jaw, three thirds. Speed is the goal here — loose and fast, not perfect. Construction drawing should feel automatic.",
+      "tip": "Varying the head construction is how you get character diversity. The same feature set on a narrow jaw vs a wide jaw reads as a different person.",
+      "icon": "people-outline"
+    }
+  ]
+}

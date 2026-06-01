@@ -1,0 +1,67 @@
+{
+  "id": "3-8",
+  "packId": "pack-3",
+  "exampleImage": "lesson-3-8.jpg",
+  "title": "Atmospheric Perspective",
+  "objective": "Use tone, detail, and contrast to make backgrounds recede and create convincing depth without construction lines.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "3-8-1",
+      "title": "A different kind of depth",
+      "instruction": "Linear perspective (VPs and horizon lines) creates geometric depth. Atmospheric perspective creates depth through tone and detail — it's based on the fact that air scatters light. Distant objects appear lighter, less detailed, and lower in contrast than close objects. You see this in mountain ranges, cityscapes, and anywhere you can see a long distance.",
+      "tip": "Atmospheric perspective is often the more immediately readable depth cue — viewers feel depth before they consciously notice the linear perspective geometry.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "3-8-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 6px, Smoothing 20%, full opacity (100%). This lesson is about tonal values, not construction lines — so we'll work at full opacity throughout.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%, Opacity 100%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "3-8-3",
+      "title": "The three depth rules",
+      "instruction": "Atmospheric perspective follows three rules that always apply together:\n\n1. Distant objects are lighter (closer to the tone of the sky/background).\n2. Distant objects have less contrast (dark and light values compress toward mid-tone).\n3. Distant objects have less detail (edges soften, textures disappear).\n\nClose objects are the opposite: darker, higher contrast, crisper detail.",
+      "tip": "Think of it like looking through layers of frosted glass. Each layer makes things lighter, blurrier, and lower contrast.",
+      "icon": "layers-outline"
+    },
+    {
+      "id": "3-8-4",
+      "title": "Draw a simple mountain scene",
+      "instruction": "Draw a simple landscape: three overlapping mountain silhouettes — one near, one mid-distance, one far. Draw the nearest mountain with a dark, high-contrast silhouette and some texture on its surface. Draw the middle mountain slightly lighter with a softer edge and less texture. Draw the far mountain as a very light, soft shape — almost the same tone as the sky.",
+      "tip": "Overlap is essential — it tells the viewer which mountains are in front. Atmospheric perspective tells them how far back each one is.",
+      "icon": "image-outline"
+    },
+    {
+      "id": "3-8-5",
+      "title": "Practise tonal compression",
+      "instruction": "On a new layer, draw three identical simple trees — one on the left (near), one centre (mid), one right (far). Fill the near tree with full dark tone. Fill the mid tree with a lighter grey. Fill the far tree with a very light grey, almost white. No linear perspective needed — the tonal difference alone creates depth.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for the tree exercise",
+      "tip": "The most common error is not making the far objects light enough. Push the distant tones much lighter than feels natural — atmospheric depth is easy to underdo.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "3-8-6",
+      "title": "Combine with linear perspective",
+      "instruction": "The most convincing depth uses both systems together. Draw a street or road receding into the distance using linear perspective (lines converging to a VP). Then apply atmospheric perspective on top: foreground elements are dark and detailed, background elements are light and soft. Together they create depth that both the logical and emotional parts of the viewer's brain respond to.",
+      "icon": "git-merge-outline"
+    },
+    {
+      "id": "3-8-7",
+      "title": "Soften edges in the background",
+      "instruction": "Background objects don't just get lighter — their edges also soften. In Fresco, you can simulate this by switching to the Graphite Soft brush from the Sketching category for background elements. This brush has a naturally softer edge that reads as distance. Use the crisp Graphite for foreground, and the softer variant for anything in the far background.",
+      "frescoHint": "Left toolbar → Brush icon → Sketching → Graphite soft → use for distant elements only",
+      "tip": "Mixing brush hardness by distance is a subtle but powerful technique. Viewers feel the depth even if they can't explain why.",
+      "icon": "color-wand-outline"
+    },
+    {
+      "id": "3-8-8",
+      "title": "Pack 3 complete",
+      "instruction": "You've completed Perspective & Depth. You understand the horizon line, one-point, two-point, and three-point perspective, and atmospheric perspective. You can draw rooms, streets, and dramatic architectural views. You can make backgrounds recede without construction lines. These tools apply to everything — environments, characters in spaces, product illustrations, and beyond. Pack 4 builds directly on this with light and shadow.",
+      "icon": "trophy-outline"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "4-5",
+  "packId": "pack-4",
+  "exampleImage": "lesson-4-5.jpg",
+  "title": "Hatching & Cross-Hatching",
+  "objective": "Build tone and texture using controlled parallel lines — the classic pencil and ink shading technique.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "4-5-1",
+      "title": "Why hatching matters",
+      "instruction": "Hatching is the technique of building tone using parallel lines rather than solid fills. It's the dominant shading method in pen and ink illustration, technical drawing, comics, and fine art printmaking. It also works beautifully with digital pencil brushes. Unlike blending, hatching preserves mark quality — your strokes remain visible and expressive, giving drawings texture and energy.",
+      "tip": "Dürer, da Vinci, and Rembrandt all hatched. It's not a beginner workaround — it's a legitimate, sophisticated technique used throughout art history.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "4-5-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 4px, Smoothing 15%, Opacity 80%. A slightly smaller brush shows the individual lines more clearly. Keep the colour black.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 4px → sliders icon → Smoothing 15%, Opacity 80%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "4-5-3",
+      "title": "Basic hatching — parallel lines",
+      "instruction": "Draw a row of parallel diagonal lines spaced evenly — about 3–4px apart. All lines should go in the same direction (45 degrees is classic). Keep the pressure consistent. This is basic hatching: a single set of parallel lines. The closer the lines, the darker the tone. The further apart, the lighter. Draw three hatched squares: close spacing (dark), medium spacing (mid-tone), wide spacing (light).",
+      "tip": "Use the ghosting method from Pack 1 — rehearse each stroke in the air before drawing it. Hatching lines should be confident and even, not tentative and wobbly.",
+      "icon": "reorder-four-outline"
+    },
+    {
+      "id": "4-5-4",
+      "title": "Cross-hatching — two directions",
+      "instruction": "Cross-hatching adds a second layer of lines at a different angle (typically 90 degrees to the first, so if your first layer is at 45°, the second goes at 135°). This doubles the density of marks and creates darker tones than single hatching alone. Draw the same three squares again — this time with cross-hatching. Compare to your single-hatched squares. The tone is richer and more textured.",
+      "tip": "The angle between the two layers doesn't have to be 90 degrees. 60–80 degrees creates a fine mesh; 90 degrees creates a grid. Different angles create different textures.",
+      "icon": "grid-outline"
+    },
+    {
+      "id": "4-5-5",
+      "title": "Multi-directional cross-hatching",
+      "instruction": "Adding a third (and fourth) layer of hatching at additional angles creates very dark, dense tones. Renaissance printmakers used three and four layers to achieve near-black values. Practise: start with light hatching at 45°, add 135°, then add near-horizontal lines, then near-vertical. Each layer darkens the tone further. This is how you achieve a full value range using only lines.",
+      "tip": "Rotate your iPad or stylus angle rather than your wrist to draw hatching in different directions comfortably.",
+      "icon": "layers-outline"
+    },
+    {
+      "id": "4-5-6",
+      "title": "Contour hatching",
+      "instruction": "Contour hatching follows the surface of the form — lines curve to describe the shape rather than running at a fixed angle. On a sphere, contour hatch lines curve around the surface like the lines of latitude on a globe. This technique makes the shading describe both the tone AND the form simultaneously. Draw a sphere and use curved contour hatching instead of straight parallel lines.",
+      "tip": "Contour hatching is more difficult but more expressive. The viewer's eye reads the curve of the lines as the curve of the surface — even at small sizes.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "4-5-7",
+      "title": "Shade a cube with hatching",
+      "instruction": "Draw a cube in two-point perspective. Shade each face using hatching: light face gets very wide-spaced, airy hatching lines. Mid face gets medium spacing. Dark face gets dense cross-hatching. The edges of the faces should be clean — don't let hatching bleed across the edge of a plane.",
+      "tip": "Change the direction of hatching on each face of the cube — this makes the plane direction immediately readable. Left face might hatch at 45°, right face at 135°, top face near-horizontal.",
+      "icon": "cube-outline"
+    },
+    {
+      "id": "4-5-8",
+      "title": "Review",
+      "instruction": "Look at your hatched and cross-hatched exercises together. Can you read a full value scale from light (wide spacing) to dark (dense cross-hatching)? Does the cube read as three distinct planes? Does the sphere feel rounded, with tone building smoothly from the hatched lines? Hatching is a skill that improves rapidly with repetition — a 10-minute hatching warm-up is as valuable as the line-confidence exercises from Pack 1.",
+      "icon": "eye-outline"
+    }
+  ]
+}

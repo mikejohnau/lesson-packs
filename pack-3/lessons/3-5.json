@@ -1,0 +1,75 @@
+{
+  "id": "3-5",
+  "packId": "pack-3",
+  "exampleImage": "lesson-3-5.jpg",
+  "title": "Drawing a Room",
+  "objective": "Apply one-point perspective to draw a believable interior space from scratch.",
+  "estimatedMinutes": 25,
+  "steps": [
+    {
+      "id": "3-5-1",
+      "title": "Interiors and one-point perspective",
+      "instruction": "A room viewed straight-on is the perfect subject for one-point perspective. The back wall is a flat rectangle. The floor, ceiling, and side walls all recede to a single vanishing point. Once the shell of the room is established, every piece of furniture inside it follows the same rules. This lesson builds a complete room from scratch.",
+      "tip": "Interior designers, architects, and game concept artists use exactly this method to visualise rooms before they're built.",
+      "icon": "home-outline"
+    },
+    {
+      "id": "3-5-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 15%, Opacity 40%. This lesson has several layers — set up the Layers panel as you go.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "3-5-3",
+      "title": "Draw the back wall",
+      "instruction": "Draw a rectangle in the centre of the canvas — roughly 600 x 500px. This is the back wall of the room. Position it slightly above centre so there's more floor visible than ceiling (this reads more naturally as a room). Place a vanishing point in the centre of this rectangle.",
+      "tip": "The back wall rectangle defines the proportions of the room. A wide, short rectangle = wide room. A tall rectangle = high-ceilinged room. Choose deliberately.",
+      "icon": "square-outline"
+    },
+    {
+      "id": "3-5-4",
+      "title": "Add the floor, ceiling, and side walls",
+      "instruction": "From each corner of the back wall rectangle, draw lines extending out to the edges of the canvas — all aiming through the vanishing point. The top two corners give you the ceiling edges. The bottom two corners give you the floor edges. The left and right corners give you the side walls. You now have a complete room shell.",
+      "tip": "Don't be afraid to extend these lines well beyond the back wall — the further they extend, the larger the room feels.",
+      "icon": "resize-outline"
+    },
+    {
+      "id": "3-5-5",
+      "title": "Add a window to the back wall",
+      "instruction": "On the back wall, draw a rectangle to represent a window. Add lines from each corner of the window to the vanishing point — these are the window's \"depth\" on the wall surface (the window reveal). Add a second, slightly smaller rectangle inside the window to represent the glass pane. A window on the back wall in one-point perspective is always a flat rectangle.",
+      "tip": "Objects on the back wall don't recede — they're face-on. Only objects that extend into the room (toward you) need perspective lines.",
+      "icon": "tablet-landscape-outline"
+    },
+    {
+      "id": "3-5-6",
+      "title": "Add a table in the room",
+      "instruction": "Add a new layer. Draw a table using one-point perspective: a rectangular tabletop with receding edges converging to the VP, and four vertical legs dropping straight down. Keep the table below the horizon line so you can see its top surface. Scale it relative to the room — if the ceiling is 3m high in your scene, the table should be roughly a quarter of that height.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for furniture",
+      "tip": "Scale is the most common mistake in interior drawing. Everything in the room should be sized relative to a human — who would be roughly 75–80% of the ceiling height.",
+      "icon": "layers-outline"
+    },
+    {
+      "id": "3-5-7",
+      "title": "Add a door",
+      "instruction": "Add a door on one of the side walls. On a side wall in one-point perspective, the door's far edge follows the VP (it angles away from you). The near edge is vertical. The top of the door has a line going to the VP. Standard door height is about 2m — in your drawing, scale it relative to the ceiling height.",
+      "tip": "Doors and windows on side walls are harder than on the back wall because they recede. Always use the VP to find their top and bottom edges.",
+      "icon": "exit-outline"
+    },
+    {
+      "id": "3-5-8",
+      "title": "Add a final lines layer and ink it",
+      "instruction": "Create a new layer on top of all construction lines. Increase brush opacity to 100%. Use the Graphite to draw clean, confident final lines over your construction sketch. Focus on the most important structural edges. You don't need to trace every construction line — select the edges that make the room readable.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer on top → sliders icon → Opacity → 100%",
+      "icon": "create-outline"
+    },
+    {
+      "id": "3-5-9",
+      "title": "Review",
+      "instruction": "Hide all construction layers and look at just your final lines. Does the room feel spatially coherent? Can you sense the floor, ceiling, and walls? Does the furniture feel like it's sitting in the space rather than floating? The test is simple: could someone walk into this room? If the answer is yes, you've succeeded.",
+      "frescoHint": "Taskbar → Layers → tap eye icon on each construction layer to hide → review final lines only",
+      "icon": "eye-outline"
+    }
+  ]
+}

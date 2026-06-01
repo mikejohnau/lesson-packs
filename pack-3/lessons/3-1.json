@@ -1,0 +1,58 @@
+{
+  "id": "3-1",
+  "packId": "pack-3",
+  "exampleImage": "lesson-3-1.png",
+  "title": "The Horizon Line",
+  "objective": "Understand the horizon line and how it controls the viewer's eye level in every drawing.",
+  "estimatedMinutes": 15,
+  "steps": [
+    {
+      "id": "3-1-1",
+      "title": "What perspective actually is",
+      "instruction": "Perspective is the system that makes flat drawings look three-dimensional. It's not magic or guesswork — it's a set of simple rules about how parallel lines appear to converge as they move away from you. Pack 3 teaches those rules one at a time, starting with the most fundamental: the horizon line.",
+      "tip": "Every photograph you've ever seen follows the rules of perspective automatically — the camera records it. When you draw, you have to apply those rules deliberately.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "3-1-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media, size 5px, Smoothing 15%. Lower the opacity to 40% via the sliders icon — we'll use light construction lines throughout this pack.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "3-1-3",
+      "title": "Draw the horizon line",
+      "instruction": "Draw a single horizontal line across the middle of your canvas. This is the horizon line — the most important line in perspective drawing. It always represents your eye level: the height at which your eyes are positioned when looking at the scene.",
+      "tip": "The horizon line is always perfectly horizontal, regardless of whether you can literally see the horizon in your scene. Even inside a room, the horizon line exists at your eye level.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "3-1-4",
+      "title": "Eye level changes everything",
+      "instruction": "Draw three more horizontal lines on the same canvas — one near the very top, one near the very bottom, and one a third of the way up. Each one represents a different eye level. Now draw a simple box below each horizon line. Notice: a low horizon shows the top of the box (bird's-eye view). A high horizon shows more of the side. This is why choosing your horizon line is one of the first decisions in any drawing.",
+      "tip": "Comics and cinema use horizon line placement deliberately to create mood. Low horizon = heroic, dramatic. High horizon = vulnerable, observational.",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "3-1-5",
+      "title": "Above and below the horizon",
+      "instruction": "Any object above your horizon line is seen from below — you see its underside. Any object below your horizon is seen from above — you see its top. Objects that straddle the horizon (like a table at exactly eye level) show neither top nor bottom — just a flat edge. Draw one box above, one below, and one right on the horizon to see how this works.",
+      "tip": "This rule is automatic in real life. When you sit at a table, you see the tabletop. Stand on a chair and the table's top disappears — you see its edge. Same table, different horizon.",
+      "icon": "layers-outline"
+    },
+    {
+      "id": "3-1-6",
+      "title": "The horizon in real scenes",
+      "instruction": "Look around the room you're in. The horizon line is at your eye level — if you're sitting, it's roughly at sitting head height. Look at a wall: the horizon line is the invisible horizontal band where your eye naturally rests. Everything above it angles down toward it; everything below angles up toward it. This is the fundamental law of perspective.",
+      "icon": "scan-outline"
+    },
+    {
+      "id": "3-1-7",
+      "title": "Practise placement",
+      "instruction": "Draw three separate small scenes on one canvas — each with a different horizon placement. Scene 1: horizon at 20% from top (bird's-eye, looking down). Scene 2: horizon at 50% (neutral, standing view). Scene 3: horizon at 80% from top (worm's-eye, looking up). In each, draw a simple box to show the effect. This trains your eye to use horizon placement as a compositional tool.",
+      "icon": "grid-outline"
+    }
+  ]
+}

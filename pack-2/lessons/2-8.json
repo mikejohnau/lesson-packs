@@ -1,0 +1,76 @@
+{
+  "id": "2-8",
+  "packId": "pack-2",
+  "exampleImage": "lesson-2-8.png",
+  "title": "Construction Review",
+  "objective": "Draw the four core forms from memory, then combine them into a composed scene — consolidating everything from Pack 2.",
+  "estimatedMinutes": 25,
+  "steps": [
+    {
+      "id": "2-8-1",
+      "title": "Pack 2 in review",
+      "instruction": "Over the last seven lessons you've covered: sphere construction and shading, cube and two-point perspective, cylinders and cones, combining forms into objects, proportion measurement, negative space, and a full still life. This final lesson asks you to draw all four core forms from memory — no instruction on how, just do it. You know more than you think.",
+      "tip": "Drawing from memory is how you test genuine understanding. If you can construct a form without step-by-step help, it's in your visual library for life.",
+      "icon": "school-outline"
+    },
+    {
+      "id": "2-8-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 6px, Smoothing 20%. Divide the canvas mentally into four quadrants — you'll draw one form in each.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "2-8-3",
+      "title": "Draw a sphere from memory",
+      "instruction": "In the top-left quadrant, draw a sphere from scratch. No steps, no prompts — just circle, light source, core shadow, highlight, reflected light, cast shadow. Take your time. When you're done, check it against what you remember: does the shading feel round? Is the cast shadow below and to the correct side?",
+      "tip": "If you get stuck, ask yourself: where is the light? Then: where is the darkest point on the surface? Work outward from those two answers.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "2-8-4",
+      "title": "Draw a cube from memory",
+      "instruction": "In the top-right quadrant, draw a cube using two-point perspective — horizon line, two vanishing points, front vertical edge, top and bottom planes. Shade the three faces with three distinct values. Don't look up the steps.",
+      "tip": "If the perspective looks off, check that all horizontal edges on each face are actually aiming at one of the two vanishing points.",
+      "icon": "cube-outline"
+    },
+    {
+      "id": "2-8-5",
+      "title": "Draw a cylinder from memory",
+      "instruction": "In the bottom-left quadrant, draw a cylinder — top ellipse, vertical sides, bottom ellipse, and smooth tonal shading from light left to dark right with a reflected light strip at the edge.",
+      "icon": "tablet-portrait-outline"
+    },
+    {
+      "id": "2-8-6",
+      "title": "Draw a cone from memory",
+      "instruction": "In the bottom-right quadrant, draw a cone — base ellipse, two angled sides meeting at an apex, shaded with strokes radiating from the apex to the base. Add a cast shadow.",
+      "icon": "triangle-outline"
+    },
+    {
+      "id": "2-8-7",
+      "title": "Combine the forms into a scene",
+      "instruction": "Create a new canvas. Arrange all four forms into a simple scene — imagine a sphere sitting on top of a cube, with a cylinder and cone placed around them. Draw them together as a composed arrangement. Apply a single consistent light source. This is the hardest part of the lesson: every form must read as if it's in the same space, lit by the same light.",
+      "tip": "Think about which forms are in front and which are behind. Use overlap to show depth. The form in front has a clear, unbroken outline. The form behind is partially hidden.",
+      "icon": "layers-outline"
+    },
+    {
+      "id": "2-8-8",
+      "title": "Add cast shadows between forms",
+      "instruction": "Where one form sits on another or near another, add contact and cast shadows. A sphere sitting on a cube should have a dark cast shadow on the cube's top face. A cylinder next to a cone should cast a shadow in the direction away from the light. These inter-form shadows are what make the composition feel physically real.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "2-8-9",
+      "title": "Self-evaluation",
+      "instruction": "Compare your four individual forms against your Pack 2 lesson drawings. Have they improved? Look at your composed scene. Which form is strongest? Which needs the most work? Pick one to practise further. The goal of this review isn't to be perfect — it's to know exactly where you are and what to work on next.",
+      "icon": "analytics-outline"
+    },
+    {
+      "id": "2-8-10",
+      "title": "Pack 2 complete",
+      "instruction": "You've completed Shapes & Construction. You can build any object from spheres, cubes, cylinders, and cones. You understand perspective, proportion, light logic, and negative space. These four core forms are the grammar of visual art — the rest of drawing is just applying them to more complex subjects. Pack 3 builds directly on everything you've done here.",
+      "icon": "trophy-outline"
+    }
+  ]
+}

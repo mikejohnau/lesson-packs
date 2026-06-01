@@ -1,0 +1,80 @@
+{
+  "id": "5-10",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-10.jpg",
+  "title": "Simple Character",
+  "objective": "Design and draw an original character combining everything from Pack 5 — face, expression, body, and personality.",
+  "estimatedMinutes": 35,
+  "steps": [
+    {
+      "id": "5-10-1",
+      "title": "From anatomy to character",
+      "instruction": "Everything in Pack 5 has been building to this: creating an original character. A character is not just a technically correct figure — it's a person with personality, silhouette, and story. This lesson guides you from blank canvas to complete character design using every skill from the pack. This is the kind of work done in game studios, animation, and illustration.",
+      "tip": "The best character designs read immediately as a person with a specific personality — before you even see their face. Silhouette and proportions carry the personality. A broad, short figure reads differently from a tall, thin one.",
+      "icon": "person-circle-outline"
+    },
+    {
+      "id": "5-10-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 20%, Opacity 35%. This is a multi-layer drawing — plan your layers from the start.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 35%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-10-3",
+      "title": "Decide on a personality",
+      "instruction": "Before drawing anything, decide on three personality traits for your character. Write them as a quick note on a scratch layer or just keep them in mind. Examples: \"confident, friendly, a little messy\" or \"reserved, thoughtful, precise\" or \"energetic, chaotic, warm\". Every design decision — proportions, expression, posture, hair — will be informed by these traits.",
+      "tip": "Personality drives design. A \"confident\" character might have a wider stance, broader shoulders, and a direct expression. A \"reserved\" character might be more closed off, arms closer to the body, eyes slightly downcast.",
+      "icon": "create-outline"
+    },
+    {
+      "id": "5-10-4",
+      "title": "Choose a proportion set",
+      "instruction": "Decide on a proportion type based on personality and role:\n\n- 7 heads: child or compact, approachable adult\n- 7.5 heads: realistic, relatable adult\n- 8 heads: heroic, confident adult\n- 8.5+ heads: stylised, fashion, or idealised\n\nDraw your proportion guide (head-height marks) down the canvas, then block in the basic figure masses: head oval, ribcage, pelvis, limb cylinders.",
+      "tip": "The proportion choice is a design decision with emotional consequences. Don't choose randomly — let the personality guide you.",
+      "icon": "resize-outline"
+    },
+    {
+      "id": "5-10-5",
+      "title": "Design the head shape",
+      "instruction": "Using the Loomis construction, build the head on a new layer. Choose a specific jaw shape, cranium proportion, and face length that matches your personality traits. A square jaw reads as strong and dependable. A round jaw reads as friendly and soft. A narrow jaw reads as delicate or scholarly. Commit to a specific shape, not a generic one.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for head construction",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "5-10-6",
+      "title": "Add features and expression",
+      "instruction": "Place the facial features using the proportion rules from Lesson 5-2. Choose an expression from Lesson 5-8 that fits the character's personality — a confident character might have a slight smile and direct eyes; a thoughtful character might have a more neutral, inward-looking expression. Add the specific eye shape, nose type, and mouth proportion that make this face distinct.",
+      "tip": "Feature design is where characters become individuals. Eyes that are slightly wide-set feel trustworthy. Eyes close-set feel intense. Slightly large eyes feel younger. Slightly smaller eyes feel more serious.",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "5-10-7",
+      "title": "Add hair and silhouette",
+      "instruction": "Design a hairstyle that fits the character's personality. The hair's silhouette contributes significantly to the overall character silhouette — wild, flowing hair gives a different read from a neat, close-cropped style. Use the mass method from Lesson 5-5: silhouette first, shadow masses, then directional strokes. The hair should feel like it has real volume around the skull.",
+      "icon": "brush-outline"
+    },
+    {
+      "id": "5-10-8",
+      "title": "Add posture and gesture",
+      "instruction": "The body's posture communicates personality as powerfully as the face. Add a gesture to your character — not a stiff standing pose, but something that feels natural to their personality. A confident character might stand with weight on one hip. A nervous character might have hunched shoulders. Keep it simple: adjust the spine curve and shoulder/hip tilt on your mannequin figure. Draw final outlines on a new layer.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for final figure lines → sliders icon → Opacity → 100%",
+      "tip": "The spine is the key to posture. A S-curve spine is natural and dynamic. A rigid straight spine looks stiff and unnatural. A C-curve spine reads as deflated or tired.",
+      "icon": "body-outline"
+    },
+    {
+      "id": "5-10-9",
+      "title": "Add shading",
+      "instruction": "Create a shading layer below the final lines. Choose one light direction and apply it consistently across the whole figure — face, hair, and body. Shade the large areas first: the shadow side of the face, the underside of the hair mass, the shadow side of the torso. Then add smaller form shadows: nose, eye sockets, under the chin, clothing folds if any.",
+      "frescoHint": "Taskbar → Layers → tap + → drag new layer below final lines layer",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "5-10-10",
+      "title": "Pack 5 and the full course complete",
+      "instruction": "You've completed the full FrescoLearn curriculum. In Pack 5 alone you've built heads from construction, placed features with accurate proportions, drawn eyes, nose, mouth, ears, and hair, captured expressions through muscle understanding, constructed a proportionate body, and designed an original character. Across all five packs, you've gone from your first mark in Fresco to confident, structured drawing across mark-making, construction, perspective, light, and character. Keep drawing every day — this is where it begins, not ends.",
+      "icon": "trophy-outline"
+    }
+  ]
+}

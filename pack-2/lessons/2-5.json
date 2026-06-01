@@ -1,0 +1,72 @@
+{
+  "id": "2-5",
+  "packId": "pack-2",
+  "exampleImage": "lesson-2-5.png",
+  "title": "Proportion Basics",
+  "objective": "Learn to measure and compare sizes accurately so objects in your drawings relate correctly to each other.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "2-5-1",
+      "title": "Why drawings look \"wrong\"",
+      "instruction": "The most common reason a drawing looks off — even when individual shapes are fine — is proportion. The handle is too big. The head is too small. One leg is longer than the other. Proportion is the relationship between the sizes of things. This lesson gives you practical tools to measure and fix it.",
+      "tip": "Your eye is poor at judging proportion in isolation. You need comparison points — measuring one thing against another.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "2-5-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media, size 6px, Smoothing 20%. Lower opacity to 40% for light construction marks.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "2-5-3",
+      "title": "The unit measurement method",
+      "instruction": "The unit method picks one measurement as your base unit and measures everything else against it. A classic example: when drawing a face, the eye is the base unit. The face is approximately five eyes wide. The nose is one eye wide. The mouth is 1.5 eyes wide. You're not measuring in centimetres — you're measuring in \"eyes\". Choose a simple object near you and pick its smallest major feature as your unit.",
+      "tip": "Artists traditionally hold their pencil or stylus at arm's length to sight-measure objects in real life. On a reference photo, you compare pixel distances by eye.",
+      "icon": "resize-outline"
+    },
+    {
+      "id": "2-5-4",
+      "title": "Draw a height and width box first",
+      "instruction": "Before drawing any object, sketch a light bounding rectangle — the smallest box that would contain the entire object. Mark the width and height of this box. Then ask: is this object taller than it is wide? By how much? A mug might be 1.2 times taller than it is wide. A laptop might be 2.5 times wider than it is tall. Getting this box right locks in the overall proportions before any detail.",
+      "tip": "Think of the bounding box as a container. If the container is the right shape, everything inside it will be roughly right too.",
+      "icon": "square-outline"
+    },
+    {
+      "id": "2-5-5",
+      "title": "Find the halfway point",
+      "instruction": "Once you have your bounding box, find its halfway point — both vertically and horizontally. Mark it lightly. Now look at your reference and ask: what is at the halfway point of the object? Is the halfway height above or below where you marked? Adjusting your halfway mark adjusts the proportions of everything in the drawing.",
+      "tip": "Halfway is easy to judge accurately. Use it as an anchor and measure everything else relative to it — upper half, lower half, left quarter, right quarter.",
+      "icon": "git-commit-outline"
+    },
+    {
+      "id": "2-5-6",
+      "title": "Draw two objects together",
+      "instruction": "Place two different objects side by side — a mug and a water bottle, or a phone and a book. Draw both on the same canvas. The challenge is getting their relative sizes right: if the bottle is 1.8x taller than the mug in real life, it should be 1.8x taller in your drawing. Measure with the unit method: use the mug's height as your unit, and determine how many \"mugs tall\" the bottle is.",
+      "icon": "albums-outline"
+    },
+    {
+      "id": "2-5-7",
+      "title": "Check proportions with a straight edge",
+      "instruction": "Hold your stylus horizontally across the canvas (without touching it) to check horizontal alignments. Ask: does the top of the bottle line up with where it should relative to the mug? Where does the bottle's label start? Does that match the correct point on your drawing? Use the horizontal guide to catch things that drift higher or lower than they should be.",
+      "tip": "Proportion errors are usually vertical — things are placed too high or too low. Horizontal sweeps across the drawing catch these instantly.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "2-5-8",
+      "title": "Correct your proportions",
+      "instruction": "Using a two-finger tap to undo, or by selecting and moving elements, fix the proportions you identified as off. Don't be precious about it — correcting proportion errors early is far faster than fixing them after you've shaded. This editing habit is what separates improving artists from those who get stuck.",
+      "frescoHint": "Two-finger tap to undo → or left toolbar → Selection tool → select and move element",
+      "icon": "build-outline"
+    },
+    {
+      "id": "2-5-9",
+      "title": "Review",
+      "instruction": "Compare your drawing to the real objects. Squint your eyes so details blur and only the shapes and proportions remain. Does the drawing read as the right objects in the right relationship? Proportion doesn't need to be perfect — it needs to be convincing. If someone can identify both objects and roughly sense their relative size, you've succeeded.",
+      "icon": "eye-outline"
+    }
+  ]
+}

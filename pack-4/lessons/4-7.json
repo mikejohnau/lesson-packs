@@ -1,0 +1,66 @@
+{
+  "id": "4-7",
+  "packId": "pack-4",
+  "exampleImage": "lesson-4-7.jpg",
+  "title": "Cast Shadows",
+  "objective": "Draw accurate cast shadows that ground objects in space and reinforce the light direction.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "4-7-1",
+      "title": "Cast shadows vs form shadows",
+      "instruction": "There are two types of shadow in any drawing. Form shadow is the dark side of the object itself — the part turned away from the light. Cast shadow is the shadow the object throws onto another surface. Both are essential, but cast shadows are the more powerful grounding element — they tell the viewer exactly where the object is sitting in space and where the light is coming from.",
+      "tip": "An object with no cast shadow appears to float. An object with a cast shadow sits firmly in its environment. This single element has an enormous impact on the sense of physical reality in a drawing.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "4-7-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 6px, Smoothing 20%, Opacity 100%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%, Opacity 100%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "4-7-3",
+      "title": "The shadow construction method",
+      "instruction": "Cast shadows are constructed using two sets of lines:\n\n1. Light rays — lines from the light source through each key point on the object down to the ground.\n2. Ground lines — lines from the base of each key point along the ground plane.\n\nWhere a light ray meets its corresponding ground line is a point on the cast shadow edge. Connect these points and you have the accurate shadow shape. Draw a simple box and construct its shadow using this method.",
+      "tip": "For a distant light source (like the sun), light rays are parallel — they don't fan out from a single point. For a nearby point light source, they do fan out.",
+      "icon": "git-merge-outline"
+    },
+    {
+      "id": "4-7-4",
+      "title": "Shadow direction follows light direction",
+      "instruction": "The cast shadow always falls on the opposite side of the object from the light. Light from the upper left → shadow falls to the lower right. Light from above → shadow falls directly below. Draw the same simple cylinder three times with different light positions and construct accurate cast shadows for each. Notice how the shadow changes shape and direction with each light position.",
+      "tip": "The shadow direction is exactly opposite to the light direction projected onto the ground plane. If you can see where the light points, you can immediately know where the shadow falls.",
+      "icon": "sunny-outline"
+    },
+    {
+      "id": "4-7-5",
+      "title": "Shadow shape follows object shape",
+      "instruction": "The cast shadow shape is a distorted version of the object's silhouette, stretched along the light direction. A circular base (cylinder) casts an elliptical shadow. A square base (box) casts a quadrilateral shadow. A pointed cone casts a triangular shadow. The shadow is always wider and more distorted as the light angle gets lower (more horizontal).",
+      "tip": "Think of the shadow as the object's \"footprint\" projected onto the ground in the direction of the light. Any irregularity in the object's silhouette will appear in the shadow.",
+      "icon": "triangle-outline"
+    },
+    {
+      "id": "4-7-6",
+      "title": "Hard vs soft shadow edges",
+      "instruction": "Shadow edge sharpness depends on the light source. A small, bright source (bare bulb, bright sun) casts hard-edged shadows. A large, diffuse source (overcast sky, softbox) casts soft, gradual shadow edges. In your drawing, hard shadow edges are easy — just draw a clean line. Soft edges require feathering: gradually reducing tone over a short distance at the shadow's edge.",
+      "tip": "Outdoor shadows in direct sunlight have hard edges near the object and slightly softer edges further away — the shadow \"blooms\" with distance. This is called the penumbra.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "4-7-7",
+      "title": "Shadow on curved surfaces",
+      "instruction": "When a cast shadow falls on a curved surface (like a shadow across a sphere or a wall), the shadow follows the contour of that surface rather than staying flat. Draw a cylinder casting a shadow onto a sphere nearby. The shadow on the sphere wraps around its surface — it's curved, not straight. This wrapped shadow is powerful evidence of both the surface's curvature and the light's direction.",
+      "tip": "Shadows that wrap around surfaces are one of the clearest depth cues in all of drawing. They tell the viewer about the receiving surface's shape, not just the casting object.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "4-7-8",
+      "title": "Review",
+      "instruction": "Look at all the cast shadows you've drawn in this lesson. For each: (1) Does the shadow fall in the correct direction — opposite the light? (2) Is it the right shape — derived from the object's silhouette? (3) Is the edge quality correct — hard or soft depending on the light source? (4) Is it dark enough — cast shadows should be the darkest tone in the scene. If any of these four checks fail, the shadow will undermine rather than support the drawing.",
+      "icon": "eye-outline"
+    }
+  ]
+}

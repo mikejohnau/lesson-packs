@@ -1,0 +1,81 @@
+{
+  "id": "2-7",
+  "packId": "pack-2",
+  "exampleImage": "lesson-2-7.png",
+  "title": "Still Life Setup",
+  "objective": "Arrange and draw a simple multi-object still life using construction, proportion, and negative space together.",
+  "estimatedMinutes": 30,
+  "steps": [
+    {
+      "id": "2-7-1",
+      "title": "Putting it all together",
+      "instruction": "This lesson brings together everything from Pack 2: 3D forms, perspective, proportion, and negative space. A still life is the classic training ground for all these skills — it's static (unlike figures), complex enough to be challenging, and simple enough to be achievable. Professional artists regularly return to still life to sharpen their fundamentals.",
+      "tip": "Still life drawing is not about being old-fashioned. It's structured problem-solving with a visual reference — the same cognitive process as drawing a product, character, or environment.",
+      "icon": "library-outline"
+    },
+    {
+      "id": "2-7-2",
+      "title": "Gather your objects",
+      "instruction": "Choose 3–4 objects of different heights and shapes. A good starter group: a mug, a book lying flat, and a piece of fruit. Arrange them on a table so they overlap slightly — overlapping objects create depth. Place a single clear light source (a lamp or window) to one side so you get strong light and shadow.",
+      "tip": "Overlap is crucial. Objects placed side by side with gaps between them look like a row of isolated shapes. Overlapping them makes them feel like they exist in the same space.",
+      "icon": "layers-outline"
+    },
+    {
+      "id": "2-7-3",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media, size 5px. Set Smoothing to 20% and Opacity to 35% via the sliders icon. This light setup is for your construction stage.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 35%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "2-7-4",
+      "title": "Sketch the overall composition",
+      "instruction": "Before drawing any single object, sketch the whole group as one large shape — the overall silhouette of all three objects together. This is your composition sketch. Roughly block in where each object sits within that overall shape. Is the arrangement centred? Too weighted to one side? Fix it at this stage, not after you've drawn the detail.",
+      "tip": "Draw the horizon line (the tabletop edge) and the general height of the group relative to it. This anchors everything spatially.",
+      "icon": "scan-outline"
+    },
+    {
+      "id": "2-7-5",
+      "title": "Construct each object with forms",
+      "instruction": "Now, working one object at a time, build each using the construction method from Lesson 2-4: identify its basic 3D forms, draw the primary form lightly, add secondary forms. Keep proportions in check using the methods from Lesson 2-5 — measure each object against the others. The mug should be roughly the right height relative to the fruit and the book.",
+      "tip": "Draw the objects in order of size: largest first, then fit the smaller ones in around it.",
+      "icon": "construct-outline"
+    },
+    {
+      "id": "2-7-6",
+      "title": "Add a final lines layer",
+      "instruction": "Create a new layer above your construction sketch. Set your brush opacity to 100%. Draw clean final lines over your construction, using the ghosting method from Lesson 1-4 — ghost each stroke in the air first, then execute confidently. Focus on the edges that matter: the object outlines and the key overlaps.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer → sliders icon → Opacity → 100%",
+      "tip": "Not every construction line becomes a final line. Choose the most important edges and let the others disappear.",
+      "icon": "create-outline"
+    },
+    {
+      "id": "2-7-7",
+      "title": "Check with negative space",
+      "instruction": "Before shading, look at the negative spaces in your composition — the gaps between objects, the space above and beside them. Do these shapes look right compared to what you see in real life? Adjust any outlines that are off. This is your last easy chance to fix proportion errors before shading makes changes harder.",
+      "tip": "The space between the mug handle and the mug body is a particularly useful negative space check — it's easy to make this gap too big or too small.",
+      "icon": "contract-outline"
+    },
+    {
+      "id": "2-7-8",
+      "title": "Apply consistent light and shadow",
+      "instruction": "With your single light source, shade all three objects consistently. Work on a new layer below your final lines but above the construction sketch. Apply: lit side (light), shadow side (dark), core shadow (darkest on shadow side), and reflected light (thin light strip at shadow edge). Add cast shadows where each object falls on the surface or on another object.",
+      "frescoHint": "Taskbar → Layers → tap + → drag new layer between construction and final lines layers",
+      "icon": "sunny-outline"
+    },
+    {
+      "id": "2-7-9",
+      "title": "Hide construction and evaluate",
+      "instruction": "Hide your construction sketch layer and look at the full drawing — final lines and shading only. Ask: does the composition read as three separate objects in the same space? Can you tell which is closest to you? Does the light feel consistent? Take note of what worked and what you'd approach differently.",
+      "frescoHint": "Taskbar → Layers → tap eye icon on construction sketch layer → review final drawing",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "2-7-10",
+      "title": "Well done",
+      "instruction": "You've drawn a multi-object still life using construction, proportion checking, negative space analysis, and consistent lighting. This is exactly what professional artists do — not just for still life, but for any complex scene. The same process applies to drawing vehicles, interior spaces, character designs, and environments. You've built the process.",
+      "icon": "trophy-outline"
+    }
+  ]
+}

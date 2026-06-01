@@ -1,0 +1,74 @@
+{
+  "id": "4-4",
+  "packId": "pack-4",
+  "exampleImage": "lesson-4-4.jpg",
+  "title": "Shading a Cube",
+  "objective": "Shade a cube's three planes with distinct values to make flat faces read as a solid three-dimensional form.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "4-4-1",
+      "title": "Planes vs curves",
+      "instruction": "The sphere taught you gradual tonal transitions — smooth gradients across a curved surface. The cube is the opposite: flat planes with abrupt changes at edges. Each face of a cube gets one consistent value. There's no gradient within a face (in direct lighting) — just a clean, even tone. The contrast between three different flat values is what makes a cube look solid.",
+      "tip": "Cubes and spheres are complementary training: sphere teaches blending, cube teaches flat plane shading and value control at edges.",
+      "icon": "cube-outline"
+    },
+    {
+      "id": "4-4-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 8px, Smoothing 20%, Opacity 100%. Draw a cube in two-point perspective using the method from Pack 2 — horizon line, two VPs, front vertical edge, close the faces. Make it large enough to shade clearly.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 8px → sliders icon → Smoothing 20%, Opacity 100%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "4-4-3",
+      "title": "Establish the light source",
+      "instruction": "Mark your light source above and to the left of the cube with a small X. With this light direction: the top face receives the most direct light (lightest), the left face receives angled light (mid-tone), and the right face is turned away from the light (darkest). These three values are fixed — decide them before you shade anything.",
+      "tip": "With a cube, the \"values by face\" decision is made once, up front. Unlike a sphere, you won't be blending continuously — so the planning matters more.",
+      "icon": "sunny-outline"
+    },
+    {
+      "id": "4-4-4",
+      "title": "Shade the top face — lightest",
+      "instruction": "Add a new layer for shading. Fill the top face with a very light tone — around value 2 on your scale (near white, barely grey). Use even, consistent pressure across the whole face. The goal is a completely flat, even tone with no texture. The top face should read almost as white against the other two faces.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for shading",
+      "tip": "Keep strokes consistent within a face — random directions create unwanted texture. Use parallel strokes all in the same direction to keep the fill flat and even.",
+      "icon": "color-fill-outline"
+    },
+    {
+      "id": "4-4-5",
+      "title": "Shade the left face — mid-tone",
+      "instruction": "Fill the left face with a mid-tone grey — value 4 or 5. This face is receiving light at an angle, so it's lighter than the shadow side but darker than the top. Again, use even parallel strokes to keep the tone consistent across the whole face. The transition from top face to left face should be an abrupt line — a clean edge, not a blend.",
+      "tip": "The hard edge between faces is what makes a cube look cubic. If you blend the edges, you turn the cube into something rounded. Embrace the hard edge.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "4-4-6",
+      "title": "Shade the right face — darkest",
+      "instruction": "Fill the right face with a dark tone — value 6 or 7. This face is turned away from the light and receives the least illumination. It should be clearly darker than the left face. Build up the tone in multiple passes to get an even, consistent dark grey without patchiness.",
+      "tip": "The three values — light, mid, dark — must be distinctly different. If any two faces read as similar tones, they'll merge visually and the cube will look flat.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "4-4-7",
+      "title": "Add a cast shadow",
+      "instruction": "Draw the cube's cast shadow on the ground plane: a quadrilateral shape extending down and to the right of the cube. It should be the darkest tone in the drawing — darker than even the shadow face of the cube. The near edge (touching the cube base) is sharp and dark; the far edge fades gradually.",
+      "tip": "A cast shadow is always darker than the shadow side of the object that casts it. The cube's shadow side has reflected light from the environment; the cast shadow on the ground gets none.",
+      "icon": "tablet-landscape-outline"
+    },
+    {
+      "id": "4-4-8",
+      "title": "Add a subtle plane gradient (optional)",
+      "instruction": "For a slightly more realistic result, you can add a very subtle gradient within each face — slightly darker at the far edge, slightly lighter near the corner closest to the light. This simulates the way light falls off across a surface. Keep it very subtle — the dominant read should still be three distinct flat planes.",
+      "tip": "This optional step is the difference between a diagrammatic cube and a more rendered, realistic one. Both are valid — choose based on the style you're going for.",
+      "icon": "options-outline"
+    },
+    {
+      "id": "4-4-9",
+      "title": "Review",
+      "instruction": "Squint at your cube. Can you see three distinctly different toned faces? Does the cube feel solid — like you could pick it up? The ultimate test: does the face distinction hold even when squinting? If the faces merge into a similar grey blob, push the contrast further. Separate the tones more aggressively until the cube snaps into three-dimensional space.",
+      "icon": "eye-outline"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "2-1",
+  "packId": "pack-2",
+  "exampleImage": "lesson-2-1.png",
+  "title": "Sphere Construction",
+  "objective": "Draw a convincing sphere by building it from a circle, adding light logic, and shading it into a 3D form.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "2-1-1",
+      "title": "Why construction matters",
+      "instruction": "In Pack 1 you learned to see objects as flat shapes. Pack 2 goes one level deeper: every object in the world is built from a small set of 3D forms — spheres, cubes, cylinders, and cones. Once you can construct and shade those four forms, you can draw anything. The sphere is the best starting point because shading a sphere teaches you light logic that applies to every other form.",
+      "tip": "Construction is not a beginner shortcut — it's what professional concept artists, illustrators, and animators do every time they draw.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "2-1-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new square canvas at 2048 x 2048px. In the left toolbar tap the brush icon, choose Dry Media, and select Graphite. Set the size to 6px using the size slider at the top. Then tap the sliders icon next to the size slider and set Smoothing to 20%. Keep your colour set to black — we'll work in greyscale for this whole pack.",
+      "frescoHint": "Home → Create new → 2048×2048px → left toolbar → Brush → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "2-1-3",
+      "title": "Draw a large circle",
+      "instruction": "Draw a large freehand circle in the centre of your canvas — roughly 600–700px across (about a third of the canvas width). Don't try to be perfect. Once drawn, hold your stylus still at the end of the stroke to trigger Snap to Shape, which will clean it into a smooth ellipse. This is your sphere outline.",
+      "frescoHint": "Draw circle → hold stylus still at end of stroke → Snap to Shape",
+      "tip": "Make it large. Small shapes are harder to shade well and you'll need room inside the circle for all the tonal work to come.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "2-1-4",
+      "title": "Add a construction cross",
+      "instruction": "Draw two light lines through the centre of your circle — one horizontal, one vertical. These are just reference guides. They help you find the middle and keep your shading symmetrical. Use very light pressure so these lines are much lighter than your outline.",
+      "tip": "Keep these faint — they're scaffolding, not part of the final drawing. You'll hide them later.",
+      "icon": "add-outline"
+    },
+    {
+      "id": "2-1-5",
+      "title": "Decide on your light source",
+      "instruction": "Before shading anything, decide where your light is coming from. For this exercise, place it at the upper left — imagine a lamp sitting at the 10 o'clock position above your sphere. Lightly mark a small X or dot just outside the circle at that position as a reminder. Everything you shade will flow from this decision.",
+      "tip": "Consistent lighting is the difference between a form that looks 3D and one that looks flat. Commit to one light direction and never change it mid-drawing.",
+      "icon": "sunny-outline"
+    },
+    {
+      "id": "2-1-6",
+      "title": "Shade the shadow zone",
+      "instruction": "The darkest area on a sphere is called the core shadow — it's a curved band on the opposite side from the light. With your light at the upper left, shade a curved area in the lower right of the sphere. Use light circular strokes to build up tone gradually. Don't fill it solid — leave a thin strip of slightly lighter tone right at the edge of the sphere (this is reflected light from the ground).",
+      "tip": "Shade in circles, following the curved surface of the sphere. Marks that follow the form make the surface feel rounded.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "2-1-7",
+      "title": "Blend toward the highlight",
+      "instruction": "The tone should graduate smoothly from dark (core shadow, lower right) through mid-tone (the large middle area) to light (upper left, near the light source). Using very light pressure, add light hatching to the mid-tone area and leave the upper-left zone completely untouched — that's your highlight. Work slowly. The smoother the gradient, the rounder the sphere looks.",
+      "tip": "The highlight area should be roughly 15–20% of the sphere's surface. If it's smaller, the sphere looks like a matte ball. If it's larger, it looks flat.",
+      "icon": "color-fill-outline"
+    },
+    {
+      "id": "2-1-8",
+      "title": "Add a cast shadow",
+      "instruction": "A sphere sitting on a surface casts a shadow on that surface. Draw the cast shadow as an ellipse shape beneath and slightly to the right of the sphere (opposite the light direction). It should be darkest immediately under the sphere and fade out at the far edge. A cast shadow grounds the sphere — without it, the sphere looks like it's floating.",
+      "tip": "The cast shadow is always darkest closest to the object. It gets lighter and softer as it moves further away.",
+      "icon": "tablet-landscape-outline"
+    },
+    {
+      "id": "2-1-9",
+      "title": "Review your sphere",
+      "instruction": "Step back and look at your drawing. Does the sphere look round? The key checks are: (1) smooth tonal gradient from dark to light, (2) a clear highlight zone, (3) a thin strip of reflected light at the darkest edge, (4) a cast shadow beneath. If it looks flat, you likely have too little contrast — push the dark areas darker. If it looks like a flat disc, check that your core shadow is curved and follows the sphere's surface.",
+      "icon": "eye-outline"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "5-5",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-5.jpg",
+  "title": "Ears & Hair",
+  "objective": "Draw convincing ears using their underlying structure, and approach hair as mass and shape rather than individual strands.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "5-5-1",
+      "title": "The overlooked features",
+      "instruction": "Ears and hair are the features beginners most often avoid or rush through. Ears feel complex; hair feels impossible. Both are simpler than they appear once you have a system. Ears follow a predictable structure of nested curves. Hair is drawn as large masses with a few key strands, not as individual hairs — the same way you draw foliage in a tree.",
+      "tip": "A well-drawn ear signals to the viewer that the artist knows what they're doing. It's one of the details that separates a credible face drawing from a beginner one.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "5-5-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 20%, Opacity 60%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 60%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-5-3",
+      "title": "The ear's basic shape",
+      "instruction": "Start with a simple oval — taller than it is wide, slightly tilted so the top leans back. This is the outer boundary of the ear. The outer rim (helix) follows this oval. Inside it, about one-third of the way in, is a second, smaller C-shape (the antihelix). In the lower centre is the bowl-shaped concha that leads into the ear canal. At the bottom hangs the earlobe — a simple rounded lobe.",
+      "tip": "Think of the ear as a series of nested C-shapes: helix → antihelix → concha. Draw them from outside in, each slightly smaller than the last.",
+      "icon": "ear-outline"
+    },
+    {
+      "id": "5-5-4",
+      "title": "Shade the ear",
+      "instruction": "The ear is a complex relief sculpture — some areas stick out (helix, tragus) and some areas sink in (concha, ear canal). With light from above: raised areas (the helix rim, the lobe) catch the light and are lighter. Sunken areas (the concha bowl, behind the antihelix) are in shadow. The darkest area is usually inside the ear canal — near black. Shade these areas without outlining every edge.",
+      "tip": "The most important value in the ear is the dark concha bowl. Get that shadow right and the rest of the ear reads correctly around it.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "5-5-5",
+      "title": "Place the ear on the head",
+      "instruction": "Add an ear to a head construction from Lesson 5-1. Remember: the ear sits on the side plane of the head, spanning from brow level to nose-base level. Its top aligns with the brow; its bottom with the nose base. The ear tilts slightly — the top leans back about 10–15 degrees from vertical.",
+      "tip": "Ears placed too far forward make the head look wrong. The ear sits further back on the head than you instinctively want to put it — about level with the back of the eye socket.",
+      "icon": "person-outline"
+    },
+    {
+      "id": "5-5-6",
+      "title": "Hair as mass, not strands",
+      "instruction": "Hair is drawn in three stages:\n\n1. The silhouette — the overall shape of the hair mass\n2. Large light and shadow areas within the mass\n3. A few directional stroke lines to indicate flow and texture\n\nNever start by drawing individual hairs. Start with the big shape, shade the large masses, then add a handful of directional lines. The viewer's brain fills in the rest.",
+      "tip": "Hair has a highlight (a streak of light along the top), a mid-tone mass, and shadow areas where the hair falls over itself or into the neck. These three values structure the whole head of hair.",
+      "icon": "brush-outline"
+    },
+    {
+      "id": "5-5-7",
+      "title": "Draw a simple hairstyle",
+      "instruction": "On a head construction, draw a short hairstyle in three stages: first, draw the outer silhouette of the hair shape — this sits above and around the skull. Second, shade the large shadow mass (one side, or wherever the hair overlaps the face). Third, add directional strokes following the flow of the hair — a few dozen confident strokes, not hundreds of careful ones.",
+      "tip": "Hair grows from the scalp in directions, and those directions are consistent throughout a hairstyle. Look at the hairline and determine which way the hair flows — all your strokes should follow that.",
+      "icon": "color-wand-outline"
+    },
+    {
+      "id": "5-5-8",
+      "title": "Try three different hair types",
+      "instruction": "Draw three heads with different hair: straight (parallel flow lines, clean silhouette), wavy (S-curve flow lines, irregular silhouette), and curly (tight C-shaped strokes, complex bumpy silhouette). The three-stage method (silhouette → masses → directional strokes) applies to all three — only the stroke shape and silhouette texture change.",
+      "tip": "The silhouette edge of curly hair is complex and bumpy. The silhouette of straight hair is smooth and clean. Getting the silhouette right for each hair type is more important than the detail inside.",
+      "icon": "people-outline"
+    }
+  ]
+}

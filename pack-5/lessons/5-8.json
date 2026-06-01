@@ -1,0 +1,69 @@
+{
+  "id": "5-8",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-8.jpg",
+  "title": "Expressions",
+  "objective": "Draw the six core facial expressions by understanding how muscles move the features.",
+  "estimatedMinutes": 22,
+  "steps": [
+    {
+      "id": "5-8-1",
+      "title": "Expressions are muscle movements",
+      "instruction": "Every facial expression is caused by specific muscles pulling features in specific directions. Understanding which muscles create which expression removes the guesswork — instead of trying to \"make it look happy\", you know that happiness involves the zygomaticus muscle pulling the corners of the mouth up and back, and the orbicularis oculi raising the cheeks and narrowing the lower eye. This knowledge is what makes expressions convincing.",
+      "tip": "Make the expression yourself in a mirror while drawing it. You'll feel which muscles are active and can observe the results directly.",
+      "icon": "happy-outline"
+    },
+    {
+      "id": "5-8-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 20%, Opacity 60%. Plan to fit six head constructions on one canvas — arrange them in a 2×3 or 3×2 grid.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 60%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-8-3",
+      "title": "Happiness",
+      "instruction": "Draw a front-view head and apply happiness:\n\n- Mouth corners pull up and back (zygomaticus major)\n- Cheeks rise, creating a slight bulge below the eyes\n- Lower eyelids rise slightly, narrowing the eye opening\n- Crow's feet wrinkles appear at the outer eye corners\n- Nasolabial folds (smile lines) deepen from nose to mouth corners\n\nA genuine smile involves eye narrowing — a mouth-only smile reads as fake.",
+      "tip": "The key to a convincing smile is the eye narrowing. Without it, the expression looks forced or insincere. The cheeks rising is what narrows the lower lid.",
+      "icon": "happy-outline"
+    },
+    {
+      "id": "5-8-4",
+      "title": "Sadness",
+      "instruction": "Apply sadness to the second head:\n\n- Inner corners of the brows rise and pull together\n- The brow creates an oblique angle (inner corners up, outer corners flat)\n- Mouth corners pull down\n- Lower lip may push up slightly\n- Eyes may appear watery — lower lid rises slightly\n- Overall muscle tension creates a strained, pulled quality\n\nThe inner brow raise is the most distinctive element — without it, sadness looks like anger.",
+      "tip": "Sadness and anger share some features (brows pulled together) but the inner brow movement is opposite: up for sadness, down for anger.",
+      "icon": "sad-outline"
+    },
+    {
+      "id": "5-8-5",
+      "title": "Anger",
+      "instruction": "Apply anger to the third head:\n\n- Brows pull down and together (corrugator muscle creates a V-shape furrow)\n- Vertical lines appear between the brows\n- Upper eyelids narrow (eyes look squinted)\n- Nostrils may flare\n- Mouth can be pressed shut or open in a shout\n- Jaw clenches — masseter muscle visibly tightens\n\nAnger is the easiest expression to overdo. The brow shape is the most critical element.",
+      "icon": "alert-circle-outline"
+    },
+    {
+      "id": "5-8-6",
+      "title": "Fear",
+      "instruction": "Apply fear to the fourth head:\n\n- Brows raise and pull together — upper inner corners rise, creating a curved arch\n- Horizontal forehead lines appear\n- Eyes open wide — upper lids rise exposing more white above the iris\n- Mouth may open or pull back horizontally\n- Skin tension is high throughout the face\n\nThe wide-open eye is the most immediate fear signal — it's the opposite of the narrowed eye in anger.",
+      "icon": "warning-outline"
+    },
+    {
+      "id": "5-8-7",
+      "title": "Disgust",
+      "instruction": "Apply disgust to the fifth head:\n\n- Upper lip raises on one or both sides (levator labii superioris — this is the \"Elvis\" muscle)\n- Nose wrinkles\n- Brows lower slightly and pull together\n- Eyes may narrow\n- The overall expression has an asymmetric, one-sided quality\n\nDisgust is the expression most people struggle to draw convincingly — the upper lip raise is very specific and subtle.",
+      "icon": "remove-circle-outline"
+    },
+    {
+      "id": "5-8-8",
+      "title": "Surprise",
+      "instruction": "Apply surprise to the sixth head:\n\n- Brows shoot up high — both together, not wrinkled (unlike fear)\n- Eyes open very wide — similar to fear but without the brow pull-together\n- Mouth falls open — jaw drops\n- Forehead shows strong horizontal lines\n\nThe key difference from fear: in surprise, the brows raise evenly and the face is more \"open\". In fear, the brows pull together and the face is more tense.",
+      "icon": "radio-button-off-outline"
+    },
+    {
+      "id": "5-8-9",
+      "title": "Review your expression sheet",
+      "instruction": "Look at all six expressions together. Can you identify which is which immediately? The test of a good expression drawing is instant readability — no ambiguity. Check:\n\n1. Is the brow doing the right thing for each expression?\n2. Are the eyes open or closed to the right degree?\n3. Is the mouth pulling in the correct direction?\n\nExpressions fail most commonly at the brow — it's the most expressive part of the face and the first thing to fix.",
+      "icon": "eye-outline"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "5-7",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-7.jpg",
+  "title": "Face in Three-Quarter View",
+  "objective": "Turn the face at an angle — the most versatile and expressive view used in portrait and character art.",
+  "estimatedMinutes": 25,
+  "steps": [
+    {
+      "id": "5-7-1",
+      "title": "The most useful view",
+      "instruction": "The three-quarter view — where the face is turned roughly 45 degrees from front — is the most used angle in portrait painting, character design, comics, and illustration. It shows more personality than the flat front view and more of the face than the profile. It's also the hardest, because it requires understanding how the construction wraps around a three-dimensional form.",
+      "tip": "Once you can draw a convincing three-quarter view, you've essentially solved the face. All other angles are variations of the same principles.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "5-7-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 20%, Opacity 35%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 35%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-7-3",
+      "title": "Rotate the Loomis ball",
+      "instruction": "Draw the ball as before, but now shift the centre line off-centre — move it toward one side. If the face is turning left, the centre line moves left of centre. The side plane cut on the near side becomes visible and wider; the far side plane is almost at the back of the ball. This offset centre line is what makes the face appear turned.",
+      "tip": "The centre line is not just a flat marking — it wraps around the sphere. As the face turns, the centre line appears to move across the ball's surface, curving with it.",
+      "icon": "refresh-outline"
+    },
+    {
+      "id": "5-7-4",
+      "title": "Add the brow line and feature zones",
+      "instruction": "Draw the brow line curving across the ball — it's now a slightly curved horizontal rather than a flat one, because it wraps around the sphere's surface. The three thirds (forehead, mid-face, lower face) still apply but the zones are now slightly compressed on the far side of the face and wider on the near side.",
+      "tip": "The brow line curving downward toward the far side is what makes the face feel turned. A flat brow line with an offset centre line doesn't work — both must curve together.",
+      "icon": "git-commit-outline"
+    },
+    {
+      "id": "5-7-5",
+      "title": "Construct the turned jaw",
+      "instruction": "The jaw now shows asymmetry: the near side of the jaw is wider and more visible; the far side curves away and is partially hidden. The chin is no longer centred — it sits slightly to the near side. Draw the jaw from the side plane cuts downward, remembering that the far cheek curves away from you and the far side of the chin is less visible.",
+      "tip": "The most common error in three-quarter view is drawing the far side of the face as wide as the near side. The far side should be noticeably narrower — it's turning away from you.",
+      "icon": "person-outline"
+    },
+    {
+      "id": "5-7-6",
+      "title": "Place the features",
+      "instruction": "Place features on the construction. Key differences from front view:\n\n- The far eye is smaller and narrower — it's seen at an angle\n- The nose points toward the near side and casts a shadow toward the far side\n- The far side of the mouth is shorter — the corner recedes\n- The far ear is more visible — it's on the side of the head facing you\n- The near ear is mostly hidden",
+      "tip": "The nose is the feature that most clearly shows the face's turn direction — it always points toward the near side. If your nose is pointing wrong, the whole face turn feels wrong.",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "5-7-7",
+      "title": "Shade the turned face",
+      "instruction": "Three-quarter view creates a natural Rembrandt lighting opportunity: light the near side of the face (facing you), leaving the far side in shadow. The shadow runs from the far cheek down through the far jaw. The nose casts a shadow onto the upper lip and cheek. The near cheekbone, forehead, and chin catch the light.",
+      "tip": "The three-quarter view with light from the near side is one of the most classic and beautiful portrait lighting setups. The shadow side of the face adds mystery; the lit side shows structure.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "5-7-8",
+      "title": "Add hair and finish",
+      "instruction": "Add hair using the same mass method from Lesson 5-5. From three-quarter view, the hair's silhouette is particularly important — it frames the face from a diagonal angle and should feel like it has volume around the skull. Add the near ear (slightly less detail since some is hidden by hair) and finish with final lines on a new layer.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for final lines → sliders icon → Opacity → 100%",
+      "icon": "brush-outline"
+    },
+    {
+      "id": "5-7-9",
+      "title": "Reference comparison",
+      "instruction": "Import a three-quarter view portrait photo onto the canvas. Add a new layer and lay your construction lines over it: where does the centre line sit? Where is the brow line? Do the three thirds hold? Check your construction against the real face. This calibration exercise is invaluable — it trains your eye to extract proportion information from reference automatically.",
+      "frescoHint": "Title Bar → import icon → Import and place → Camera Roll → Layers → new layer → lay construction over photo",
+      "icon": "image-outline"
+    }
+  ]
+}

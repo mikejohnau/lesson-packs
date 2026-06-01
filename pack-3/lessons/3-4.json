@@ -1,0 +1,73 @@
+{
+  "id": "3-4",
+  "packId": "pack-3",
+  "exampleImage": "lesson-3-4.jpg",
+  "title": "Two-Point Perspective",
+  "objective": "Draw objects at an angle using two vanishing points — the most versatile and widely used perspective system.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "3-4-1",
+      "title": "When one point isn't enough",
+      "instruction": "One-point perspective works when you're looking straight at a face of an object. The moment you turn an object at an angle — like looking at the corner of a building instead of its flat face — you need two vanishing points. Two-point perspective (2PP) is the most commonly used system in architecture, product design, comics, and concept art.",
+      "tip": "Most of what you draw in the real world is at an angle. 2PP is not an advanced technique — it's the default perspective for most scenes.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "3-4-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 15%, Opacity 40%. You'll want the ruler available for this lesson.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "3-4-3",
+      "title": "Place the horizon and two VPs",
+      "instruction": "Draw a horizon line roughly one-third from the top of the canvas. Place VP1 near the left edge of the canvas and VP2 near the right edge. Keep them well apart — closer VPs cause distortion. These two points will control all the receding horizontal edges on your object.",
+      "tip": "The wider apart the vanishing points, the less distorted the object looks. When VPs are too close together (less than the width of the object), the corners look warped.",
+      "icon": "git-branch-outline"
+    },
+    {
+      "id": "3-4-4",
+      "title": "Draw the front vertical edge",
+      "instruction": "Draw a short vertical line below the horizon — this is the front corner of your box, the edge closest to you. In 2PP, every vertical edge stays perfectly vertical. Only the horizontal edges converge to the VPs. This single vertical line is your starting point for everything.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "3-4-5",
+      "title": "Add the top edges",
+      "instruction": "From the top of your vertical edge, draw one line angling toward VP1 (upper left) and another toward VP2 (upper right). Extend both lines a reasonable distance — these define the top edges of the two visible faces of the box.",
+      "tip": "Use Fresco's ruler to keep these lines precise. Rotate it to aim at each VP in turn.",
+      "frescoHint": "Taskbar → ruler icon → rotate and position toward VP1 → draw top-left edge → reposition toward VP2 → draw top-right edge",
+      "icon": "trending-up-outline"
+    },
+    {
+      "id": "3-4-6",
+      "title": "Close the box",
+      "instruction": "Add two more vertical lines — one at the end of the left top-edge, one at the end of the right top-edge. These are the back corners of the box. From the top of each back corner, draw a line to the opposite VP — the left back corner connects to VP2, the right back corner connects to VP1. These two lines meet at the back-top edge of the box. Finally, add the bottom edges from the base of your front vertical, mirroring the top edges to each VP.",
+      "tip": "If the lines don't quite meet, you've drifted off the VP. Extend the lines back to check — the error is usually in one of the earlier edges.",
+      "icon": "cube-outline"
+    },
+    {
+      "id": "3-4-7",
+      "title": "Shade the three planes",
+      "instruction": "Shade the box with three values: the top face is lightest (light hits it directly), the left face is mid-tone, the right face is darkest. The exact values depend on your light direction — but three distinct tones is always the rule for a box. Add a new layer and shade using the Graphite at full opacity.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer → sliders icon → Opacity → 100%",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "3-4-8",
+      "title": "Draw a second box at a different angle",
+      "instruction": "Draw a second box using the same horizon line but different VP positions — or even move the front edge to a different position. Objects at different angles have different VP positions, but they all share the same horizon line (same eye level). This is the fundamental rule that makes complex scenes coherent.",
+      "tip": "Two boxes next to each other that share the same horizon but have different VP positions look like they're turned at different angles — exactly right.",
+      "icon": "copy-outline"
+    },
+    {
+      "id": "3-4-9",
+      "title": "Review",
+      "instruction": "Compare your 2PP boxes to the 1PP boxes from Lesson 3-2. Notice how 2PP boxes feel more dynamic and natural — you're seeing two faces simultaneously, which is how we normally see objects in the real world. From here, every building, piece of furniture, and man-made object you draw uses this same system.",
+      "icon": "eye-outline"
+    }
+  ]
+}

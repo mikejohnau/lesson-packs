@@ -1,0 +1,80 @@
+{
+  "id": "2-4",
+  "packId": "pack-2",
+  "exampleImage": "lesson-2-4.png",
+  "title": "Combining Forms",
+  "objective": "Break a real object into its component 3D forms and reconstruct it by drawing those forms together.",
+  "estimatedMinutes": 25,
+  "steps": [
+    {
+      "id": "2-4-1",
+      "title": "Objects are assemblies of forms",
+      "instruction": "In Lesson 1-5 you learned to see objects as flat shapes. Now take that one level deeper: every object is also an assembly of 3D forms. A kettle is a sphere squashed into an oval body, a cylinder spout, and a curved handle. A chair is several rectangular boxes. A figure is spheres at the joints, cylinders for the limbs. This lesson teaches you to see and draw those forms.",
+      "tip": "If you can identify the forms, you can draw the object — even without reference. This is the core of drawing from imagination.",
+      "icon": "construct-outline"
+    },
+    {
+      "id": "2-4-2",
+      "title": "Set up your canvas and brush",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 6px. Open the sliders panel and set Smoothing to 20%, Opacity to 35%. Use these light construction lines for the whole sketch stage.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%, Opacity 35%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "2-4-3",
+      "title": "Choose a subject",
+      "instruction": "Look around you and pick a simple everyday object with distinct sections — a mug with a handle, a desk lamp, a pair of headphones, a teapot. Avoid anything too complex (a bicycle is too many forms for now). Place it where you can see it clearly. You'll draw it by identifying its forms — not tracing its outline.",
+      "tip": "The mug is a perfect first combined form: cylinder body, ellipse opening, and a D-shaped handle. Three forms, one recognisable object.",
+      "icon": "search-outline"
+    },
+    {
+      "id": "2-4-4",
+      "title": "Identify and list the forms",
+      "instruction": "Before drawing, mentally (or on a scrap layer) write down or sketch the basic 3D forms you can see in the object. For a mug: cylinder (body), ellipse (rim), D-shape or partial torus (handle). For a lamp: sphere or cone (shade), cylinder (pole), cylinder or disc (base). Identifying first, drawing second — this is the habit to build.",
+      "icon": "list-outline"
+    },
+    {
+      "id": "2-4-5",
+      "title": "Block in the primary form",
+      "instruction": "Draw the largest, most dominant form first — the main body. Keep it light. Focus on getting the proportions right: is it taller than it is wide? By how much? Use light marks to indicate width and height before committing to any outlines.",
+      "tip": "A common mistake is starting with the details. Always start with the biggest form and work toward the smallest.",
+      "icon": "scan-outline"
+    },
+    {
+      "id": "2-4-6",
+      "title": "Add the secondary forms",
+      "instruction": "Now add the other forms. Draw each one as a separate, clean geometric shape — cylinder, sphere, box — and position it correctly relative to the main form. Don't draw the object's actual outline yet. You're building a skeleton of forms that the object sits on top of.",
+      "tip": "Secondary forms should overlap the primary form slightly to show which one is in front. This overlap is what creates the sense of 3D space.",
+      "icon": "copy-outline"
+    },
+    {
+      "id": "2-4-7",
+      "title": "Add a final lines layer",
+      "instruction": "Create a new layer above your construction sketch. Increase your brush opacity to 100%. Now draw the actual visible edges of the object on this layer, using your construction forms as a guide. You're not tracing — you're letting the forms tell you where the edges should be.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer → sliders icon → Opacity → 100%",
+      "tip": "Where two forms meet, the edge of the form in front dominates. The form behind it disappears behind the overlap.",
+      "icon": "create-outline"
+    },
+    {
+      "id": "2-4-8",
+      "title": "Add light and shadow",
+      "instruction": "Pick one light direction and apply it consistently to every form. Each form should have: a lit side, a shadow side, and a core shadow at the transition. Because you're working with multiple forms, make sure the shadow falls in the same direction on all of them — inconsistent lighting destroys the 3D illusion.",
+      "tip": "Where one form casts a shadow on another (e.g., the handle casting a shadow on the mug body), that shadow is called a contact shadow and should be your darkest tone.",
+      "icon": "sunny-outline"
+    },
+    {
+      "id": "2-4-9",
+      "title": "Hide your construction layer and evaluate",
+      "instruction": "In the Layers panel, tap the eye icon on your construction sketch layer to hide it. Look at just your final lines and shading. Does the object read correctly? Does it look 3D? The construction lines should have done their job invisibly — the final drawing should stand on its own.",
+      "frescoHint": "Taskbar → Layers → tap eye icon on construction layer to toggle visibility",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "2-4-10",
+      "title": "Try a second, more complex object",
+      "instruction": "Pick another object with more sections — a desk lamp or a headphone are good next steps. Repeat the process: identify forms, block in the primary, add secondary forms, final lines, shade. You should find it faster and easier the second time.",
+      "icon": "refresh-outline"
+    }
+  ]
+}

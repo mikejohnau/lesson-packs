@@ -1,0 +1,74 @@
+{
+  "id": "5-9",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-9.jpg",
+  "title": "Body Proportions",
+  "objective": "Learn the proportional rules for the human body using the head as a unit of measurement.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "5-9-1",
+      "title": "The head as a unit",
+      "instruction": "The most practical way to measure the human body is to use the head height as a unit. The average adult is approximately 7–7.5 heads tall. Heroic figures in comics and concept art are often 8–9 heads tall (idealized proportions). Fashion illustration uses 9–12 heads for extreme elongation. The head unit gives you a portable, consistent measuring tool that works for any figure you draw.",
+      "tip": "Once you've drawn the head, you have your measuring unit for the entire figure. Everything else is counted in heads from that first mark.",
+      "icon": "person-outline"
+    },
+    {
+      "id": "5-9-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas in portrait orientation. Select Graphite from Dry Media at 5px, Smoothing 15%, Opacity 40%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-9-3",
+      "title": "Draw the proportion guide",
+      "instruction": "Draw a vertical line down the full height of the canvas. Mark off 7.5 equal segments — these are your head heights. Label them 1 through 7.5 from top to bottom. Use the topmost segment as your head, and everything below is measured from there. This vertical guide is the skeleton of your figure.",
+      "tip": "Use the ruler tool in Fresco to draw a precise vertical line, then mark the head heights with short horizontal ticks.",
+      "frescoHint": "Taskbar → ruler icon → position vertically → draw the proportion guide → hide ruler",
+      "icon": "reorder-four-outline"
+    },
+    {
+      "id": "5-9-4",
+      "title": "Key landmarks by head height",
+      "instruction": "Map the key body landmarks onto your guide:\n\n- 1 head: top of skull\n- 2 heads: chin / base of neck\n- 2 heads: shoulders (width = 2 heads for female, 2.5 for male)\n- 3 heads: nipple line\n- 4 heads: navel / top of hip\n- 4 heads: crotch / base of torso\n- 5 heads: mid-thigh\n- 6 heads: knee\n- 7 heads: mid-shin\n- 7.5 heads: floor / base of feet",
+      "tip": "The crotch at 4 heads (exactly halfway) is the most important landmark. It divides the body into equal upper and lower halves. If this is off, everything below it will be wrong.",
+      "icon": "list-outline"
+    },
+    {
+      "id": "5-9-5",
+      "title": "Block in the basic figure",
+      "instruction": "Using your landmark guide, block in the figure with simple shapes: oval for the head, rectangle for the ribcage, rectangle for the pelvis, cylinders for the limbs. This is a mannequin, not a figure — no detail. The ribcage and pelvis are the two main masses of the torso. Everything else attaches to them.",
+      "tip": "The ribcage is about 2 heads tall and egg-shaped (wider at the top). The pelvis is about 1 head tall and basin-shaped (wider at the bottom, narrowing toward the waist). The waist is the narrowest point between them.",
+      "icon": "body-outline"
+    },
+    {
+      "id": "5-9-6",
+      "title": "Arm proportions",
+      "instruction": "The arm: the shoulder to elbow is roughly 1.5 heads. Elbow to wrist is also roughly 1.5 heads. The hand is roughly 0.75 heads long. When the arm hangs naturally at the side, the elbow aligns with the navel (4-head mark) and the wrist aligns with the crotch (also 4-head mark — the arm is roughly the same length as the upper body). Add simple cylinder arms to your mannequin.",
+      "tip": "Arms are almost always drawn too short. When the arm hangs at the side, the fingertips reach mid-thigh — much lower than most people intuitively place them.",
+      "icon": "body-outline"
+    },
+    {
+      "id": "5-9-7",
+      "title": "Draw a complete figure at 7.5 heads",
+      "instruction": "Using all the landmarks and proportions, draw a complete simplified figure — not detailed, but proportionally accurate. Add simple feet (roughly 1 head long, pointed forward) and hands (simple wedge shapes). The goal is a figure that reads correctly at a glance, not a finished illustration.",
+      "tip": "Draw lightly and freely. This is a proportion exercise, not a polished drawing. Speed and accuracy of proportion matter more than quality of line.",
+      "icon": "person-outline"
+    },
+    {
+      "id": "5-9-8",
+      "title": "Draw a heroic 8-head figure",
+      "instruction": "Draw a second figure on the same canvas at 8 heads tall. Use the same head size but add the extra height primarily through longer legs (the crotch moves from 4 heads to 4.5 heads). This is the standard \"heroic\" proportion used in comics, concept art, and most character design. Compare it to the realistic 7.5-head figure — notice how much more dynamic and powerful the 8-head version looks.",
+      "tip": "The heroic figure doesn't just stretch proportionally — the extra height goes mostly into the legs. A stretched torso looks gangly; longer legs look powerful.",
+      "icon": "resize-outline"
+    },
+    {
+      "id": "5-9-9",
+      "title": "Review",
+      "instruction": "Look at both figures. Does the crotch sit at exactly the halfway point of each? Are the arms reaching to roughly mid-thigh? Are the elbows at navel height? Proportion errors in the figure are cumulative — a small error at the shoulder throws everything below it off. Use the head-count method to check each landmark in order from top to bottom.",
+      "icon": "eye-outline"
+    }
+  ]
+}

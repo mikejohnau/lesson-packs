@@ -1,0 +1,67 @@
+{
+  "id": "4-6",
+  "packId": "pack-4",
+  "exampleImage": "lesson-4-6.jpg",
+  "title": "Blending & Smudging",
+  "objective": "Create smooth tonal transitions using Fresco's blending tools and layering techniques.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "4-6-1",
+      "title": "Blending vs hatching",
+      "instruction": "Where hatching builds tone from visible marks, blending smooths tone into continuous gradients with no visible strokes. Both are valid — blending tends toward painterly, photorealistic results; hatching tends toward graphic, expressive results. Most artists use a mix of both. This lesson covers blending in Fresco using layering and the Smudge tool.",
+      "tip": "Neither approach is better. The choice depends on style. Illustration and concept art often blend for speed and smooth finish. Fine art drawing often hatches for texture and expressiveness.",
+      "icon": "color-wand-outline"
+    },
+    {
+      "id": "4-6-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 10px, Smoothing 30%, Opacity 60%. Higher smoothing and medium opacity are ideal for blending — smoothing keeps strokes clean while lower opacity lets you build tone gradually.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 10px → sliders icon → Smoothing 30%, Opacity 60%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "4-6-3",
+      "title": "Layered gradient blending",
+      "instruction": "The cleanest way to blend in Fresco with a pencil brush is to build tone in many light passes, each one slightly overlapping the previous. Draw a rectangle. Fill one half with heavy pressure (dark). Then move into the other half with light pressure, making short strokes that overlap the dark area. Reduce pressure further with each pass into the light zone. This builds a smooth gradient without a hard edge.",
+      "tip": "The overlap is key. Each stroke should reach back into the previous tone zone slightly, pulling the tones together. Strokes that only go up to the edge leave a visible step.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "4-6-4",
+      "title": "Using the Smudge tool",
+      "instruction": "Fresco has a dedicated Smudge tool in the left toolbar — it looks like a hand with a pointing finger. Tap it. The smudge tool pushes and blends pixels on the canvas without adding new pigment. Draw a gradient with visible strokes, then use the smudge tool to drag from the dark area into the light, smoothing the transition. Experiment with different smudge sizes and pressures.",
+      "frescoHint": "Left toolbar → Smudge tool (finger icon) → drag from dark into light zone to blend",
+      "tip": "The smudge tool can blur edges in ways that look unnatural if overused. Use it sparingly — a few well-placed smudge strokes work better than smudging everything.",
+      "icon": "finger-print-outline"
+    },
+    {
+      "id": "4-6-5",
+      "title": "Blend a sphere",
+      "instruction": "Draw a large circle. Apply the five-value zones from Lesson 4-3 using layered strokes: dark core shadow, mid-tone, light zone. Then use the smudge tool to smooth the transitions between zones. Work in small circular motions, always moving from dark into light (not light into dark, which picks up dark pigment and carries it into the light zone).",
+      "tip": "Always smudge from dark toward light. Smudging from light into dark carries dark pigment and destroys your highlight zone.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "4-6-6",
+      "title": "Graphite soft for natural blending",
+      "instruction": "Switch to Graphite soft from the Sketching category. This brush has a naturally diffuse edge that blends more easily than standard Graphite. Try shading the same sphere again using only Graphite soft with light, overlapping strokes — no smudge tool. The soft edge of the brush does the blending for you automatically, stroke by stroke.",
+      "frescoHint": "Left toolbar → Brush → Sketching → Graphite soft → shade with light overlapping strokes",
+      "tip": "Graphite soft is excellent for backgrounds, atmospheric effects, and soft ambient shadow areas. Use the crisper Graphite for foreground detail and sharp edges.",
+      "icon": "brush-outline"
+    },
+    {
+      "id": "4-6-7",
+      "title": "Compare the two approaches",
+      "instruction": "Draw two identical spheres side by side — shade one using hatching (from Lesson 4-5) and the other using blending (from this lesson). Same light source, same five value zones. Compare the results: the hatched sphere has texture and energy; the blended sphere is smoother and more photorealistic. Neither is correct — both are valid stylistic choices.",
+      "icon": "git-compare-outline"
+    },
+    {
+      "id": "4-6-8",
+      "title": "Review",
+      "instruction": "Look at your blended sphere. Is the gradient smooth — no visible steps between values? Does the highlight feel luminous against the surrounding light tone? The most common blending mistake is pressing too hard too early and creating a hard-edged dark zone that won't blend smoothly. If this happened, undo and rebuild with lighter initial strokes, gradually building darkness rather than dropping it in all at once.",
+      "icon": "eye-outline"
+    }
+  ]
+}

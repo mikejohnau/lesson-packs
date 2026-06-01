@@ -1,0 +1,80 @@
+{
+  "id": "4-8",
+  "packId": "pack-4",
+  "exampleImage": "lesson-4-8.jpg",
+  "title": "Full Still Life with Light",
+  "objective": "Draw and shade a complete multi-object still life with consistent light, shadows, and the five-value system.",
+  "estimatedMinutes": 35,
+  "steps": [
+    {
+      "id": "4-8-1",
+      "title": "The complete shading challenge",
+      "instruction": "This is Pack 4's culminating lesson. You'll draw and fully shade a still life using every technique from this pack: five values, consistent light direction, form shadows on spheres and boxes, hatching or blending (your choice), and accurate cast shadows. This is the same exercise professional illustrators and concept artists use to maintain and develop their skills throughout their careers.",
+      "tip": "Don't rush this lesson. Take your time setting up the scene and planning before you shade a single mark. The preparation is as important as the execution.",
+      "icon": "trophy-outline"
+    },
+    {
+      "id": "4-8-2",
+      "title": "Choose and arrange your objects",
+      "instruction": "Choose 3–4 objects that include at least one rounded form and one angular form — for example: a mug (cylinder), an apple (sphere), and a book (box). Arrange them with clear overlap. Set up a single light source: a desk lamp or strong window light from one side. Position the light so you get clear shadows falling across the surface.",
+      "tip": "Good light for still life: a single lamp at 45 degrees to the side, slightly above. This creates clear lit and shadow sides on every object with strong cast shadows.",
+      "icon": "layers-outline"
+    },
+    {
+      "id": "4-8-3",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 20%, Opacity 35%. Start with light construction lines — you'll add your final shading on separate layers.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 35%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "4-8-4",
+      "title": "Sketch and construct",
+      "instruction": "Using the construction method from Pack 2, lightly sketch all three objects. Use your bounding boxes and proportional measuring. Get the overall arrangement right before committing to any outlines. Check negative spaces to verify proportions. Mark your light source with an X on the canvas so you don't forget it mid-drawing.",
+      "tip": "Spend as long on this sketch stage as you need. Every proportion error you fix here saves three times the work in the shading stage.",
+      "icon": "construct-outline"
+    },
+    {
+      "id": "4-8-5",
+      "title": "Add final line layer",
+      "instruction": "Create a new layer. Raise opacity to 100%. Draw clean final lines over the construction sketch — outlines of each object and their key internal edges. Hide the construction layer when done.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer → sliders icon → Opacity → 100% → draw finals → hide construction layer",
+      "icon": "create-outline"
+    },
+    {
+      "id": "4-8-6",
+      "title": "Block in the shadow shapes",
+      "instruction": "Create a new layer below the final lines layer. Before detailed shading, block in all the shadow areas first — form shadows on each object and all cast shadows on the surface. Use a flat, even mid-dark tone. This \"shadow map\" shows you the full light/shadow structure of the scene before you add any detail.",
+      "frescoHint": "Taskbar → Layers → tap + → drag new layer below the final lines layer",
+      "tip": "Blocking in shadow shapes first is a technique used in painting and illustration. It establishes the composition's values quickly and lets you check the overall pattern before getting into detail.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "4-8-7",
+      "title": "Shade each object",
+      "instruction": "Working one object at a time, apply the full five-value system. For the apple (sphere): highlight, light, mid-tone, core shadow, reflected light. For the mug (cylinder): smooth gradient from lit side to shadow side, elliptical rim, handle. For the book (box): three flat planes of distinct value. Keep your light source consistent — every shadow on every object falls in the same direction.",
+      "tip": "Shade from darkest to lightest within each object. The dark tones set your contrast anchor; the lighter tones are all relative to that.",
+      "icon": "color-fill-outline"
+    },
+    {
+      "id": "4-8-8",
+      "title": "Refine the cast shadows",
+      "instruction": "Revisit all your cast shadows. Each should be: darker than the form shadow on the object that casts it, hardest at the edge closest to the object, and softer further away. Check that all cast shadows fall in the same direction. Where one object casts a shadow on another (the mug's handle on its body, the apple on the book) add these contact shadows — they're often the darkest tones in the whole drawing.",
+      "icon": "tablet-landscape-outline"
+    },
+    {
+      "id": "4-8-9",
+      "title": "Add surface tone",
+      "instruction": "Add a light tone to the table surface — not white, but a light grey. This gives the surface physical presence and makes the cast shadows read more clearly against it. Add a slightly darker tone in the distance of the table surface (atmospheric perspective even at close range) and a lighter tone near the front edge.",
+      "tip": "A completely white surface is rarely realistic. Even a very light grey ground plane reads as more physical and makes the whole scene feel more grounded.",
+      "icon": "layers-outline"
+    },
+    {
+      "id": "4-8-10",
+      "title": "Final review",
+      "instruction": "Step back and squint at the full drawing. Ask:\n\n1. Does the light feel consistent — all shadows in one direction?\n2. Do the five value zones read on each object?\n3. Are the cast shadows dark enough and correctly placed?\n4. Do the objects sit firmly in the scene, or do any appear to float?\n5. Is there enough contrast overall?\n\nThis is Pack 4 complete. You can now draw, construct, and shade any object in light.",
+      "icon": "trophy-outline"
+    }
+  ]
+}

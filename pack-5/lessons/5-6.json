@@ -1,0 +1,81 @@
+{
+  "id": "5-6",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-6.jpg",
+  "title": "Full Face Front View",
+  "objective": "Combine all facial features into a complete, proportionate front-view face drawing.",
+  "estimatedMinutes": 30,
+  "steps": [
+    {
+      "id": "5-6-1",
+      "title": "Bringing it all together",
+      "instruction": "Lessons 5-1 through 5-5 taught you the components: head construction, proportions, eyes, nose, mouth, ears, and hair. This lesson assembles them into a complete front-view face. The process is strictly sequential — construction first, proportion check second, features third, shading last. Skipping steps causes the errors that make faces look \"off\".",
+      "tip": "A complete face drawing is not harder than its components — it's just longer. Each step is familiar. Trust the process.",
+      "icon": "person-outline"
+    },
+    {
+      "id": "5-6-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 20%, Opacity 35%. Light construction lines to start.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 35%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-6-3",
+      "title": "Build the head construction",
+      "instruction": "Draw the Loomis ball, flatten the side planes, add the centre line, brow line, and jaw. Then add the three thirds: hairline to brow, brow to nose base, nose base to chin. Add the eye-line, nostril width lines (dropped from inner eye corners), and mouth position line. This complete grid is your construction layer — spend time getting it right.",
+      "tip": "The more complete and accurate your construction, the faster and more accurate the feature placement will be. Don't skimp on this stage.",
+      "icon": "grid-outline"
+    },
+    {
+      "id": "5-6-4",
+      "title": "Add eyes on a new layer",
+      "instruction": "Create a new layer for features. Place both eyes simultaneously on the brow line using the five-eye grid. Draw them the same size. Look at both together as you work — switch between them frequently rather than finishing one completely. Add the eyebrows above, following the brow ridge.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for features",
+      "tip": "Hold your stylus horizontally across the canvas to check that both eyes sit at exactly the same height. Even a small vertical difference reads immediately as asymmetry.",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "5-6-5",
+      "title": "Add the nose",
+      "instruction": "Place the nose using the 2/3 mark and the nostril-width lines. Draw with shadow shapes, not outlines — shade the underside of the tip and the nostril openings. Leave the bridge and tip highlight completely undrawn (no line on the lit side).",
+      "tip": "The nose is the feature that most benefits from restraint. Draw less than you think you need and evaluate — you can always add more.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "5-6-6",
+      "title": "Add the mouth",
+      "instruction": "Place the mouth between the nose base and chin using the proportion rules. Draw the cupid's bow of the upper lip, the lower lip volume, and the centre dividing line. Add the corners of the mouth as small shadow marks. Don't outline the lower lip — shade the shadow below it instead.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "5-6-7",
+      "title": "Add ears and hair",
+      "instruction": "Add the ears on the side planes, spanning brow to nose-base. Then add the hair: silhouette first, then shadow masses, then directional strokes. The hair should sit on top of and around the skull — it has volume and doesn't hug the head flatly.",
+      "tip": "From the front view, only the front portion of each ear is visible — a small C-shape on each side. Don't draw the full ear detail from the front; it would only be fully visible from the side.",
+      "icon": "brush-outline"
+    },
+    {
+      "id": "5-6-8",
+      "title": "Add a shading layer",
+      "instruction": "Create a new layer below your feature lines but above the construction sketch. Choose a light source (upper left). Block in the large shadow areas: the shadow side of the face, the underside of the nose, the upper lip, the eye socket areas. Keep it simple — large shapes first, detail later.",
+      "frescoHint": "Taskbar → Layers → tap + → drag new layer between construction and feature layers",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "5-6-9",
+      "title": "Refine the shading",
+      "instruction": "Working on the shading layer, refine each shadow area: blend the terminator line (where lit meets shadow on the face), darken the eye socket shadows, add the nose cast shadow, emphasise the shadow under the upper lip. Keep the highlight areas — forehead, nose bridge, cheekbone, chin — light or untouched.",
+      "tip": "The cheekbone is a crucial highlight — a small, bright area just below the outer eye. It defines the face's three-dimensionality more than almost any other element.",
+      "icon": "color-fill-outline"
+    },
+    {
+      "id": "5-6-10",
+      "title": "Final review",
+      "instruction": "Hide the construction layer and look at the complete face. Ask:\n\n1. Are the eyes the same size and on the same horizontal?\n2. Does the nose read without outlines on its lit side?\n3. Does the mouth feel part of the face, not pasted on?\n4. Does the shading read as a single consistent light direction?\n5. Does the face feel three-dimensional?\n\nNote what worked and what you'd approach differently. Repeat the whole process a second time — it will be significantly faster.",
+      "frescoHint": "Taskbar → Layers → tap eye icon on construction layer to hide it",
+      "icon": "trophy-outline"
+    }
+  ]
+}

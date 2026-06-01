@@ -1,0 +1,67 @@
+{
+  "id": "2-6",
+  "packId": "pack-2",
+  "exampleImage": "lesson-2-6.png",
+  "title": "Negative Space",
+  "objective": "Use the shapes between and around objects to check and improve the accuracy of your drawings.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "2-6-1",
+      "title": "What is negative space?",
+      "instruction": "Positive space is the object itself. Negative space is the space around and between objects — the background shapes, the gaps between a chair's legs, the space inside a mug's handle. Your brain is wired to focus on positive space (the object) and ignore negative space. Learning to see and draw negative space bypasses that wiring and dramatically improves your accuracy.",
+      "tip": "Negative space is most useful for checking work — if the negative space shapes look right, the object shapes are usually right too.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "2-6-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media, size 6px, Smoothing 20%. Keep the full opacity at 100% — we'll draw the negative shapes as solid filled areas.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "2-6-3",
+      "title": "The classic chair exercise",
+      "instruction": "Look at a chair (or a photo of one). The spaces between the legs, between the back rungs, between the seat and back — these are the negative shapes. Your task: draw ONLY the negative shapes, not the chair itself. Fill in the gaps with solid tone, leaving the chair shape as white empty space.",
+      "tip": "If you find yourself drawing the chair outlines, stop and look only at one negative shape at a time. Treat each gap as its own abstract shape with its own edges.",
+      "icon": "contract-outline"
+    },
+    {
+      "id": "2-6-4",
+      "title": "Choose your subject",
+      "instruction": "If you don't have a chair, pick any object with interesting gaps or a complex silhouette: headphones, a wire rack, a fork, a plant, glasses (eyeglasses). Set it up in front of you or import a reference photo onto the canvas. Place the reference on one half of the canvas.",
+      "frescoHint": "Title Bar → import icon → Import and place → Camera Roll → drag to left half → Layers → photo layer opacity 50%",
+      "tip": "Objects with handles, holes, or open frames create the most interesting negative space.",
+      "icon": "image-outline"
+    },
+    {
+      "id": "2-6-5",
+      "title": "Outline the bounding area",
+      "instruction": "Draw a rectangle or square around the entire object — this is the frame of your composition. The negative space is everything between the object and this frame, plus any gaps inside the object. Having a clear frame helps you see negative shapes as contained areas rather than vague open space.",
+      "icon": "square-outline"
+    },
+    {
+      "id": "2-6-6",
+      "title": "Draw the negative shapes",
+      "instruction": "Add a new layer. Working systematically from one corner, draw and lightly fill in each negative shape you can see. Don't think about the object — only look at the shapes of the gaps. Each gap is just an irregular polygon with specific angles and proportions. Draw those.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for negative shapes",
+      "tip": "Work around the object systematically rather than jumping to different areas. Finish one negative shape fully before moving to the next.",
+      "icon": "color-fill-outline"
+    },
+    {
+      "id": "2-6-7",
+      "title": "Compare positive and negative",
+      "instruction": "Now draw the object's outline as you normally would on a third layer. Compare your normal drawing to the silhouette left by your negative space drawing. They should match — the white shape left in your negative space drawing IS your object. If they don't match, one of them is wrong. Negative space often catches proportion errors the eye misses.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for positive drawing → compare by toggling eye icons",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "2-6-8",
+      "title": "Apply to your current drawings",
+      "instruction": "From now on, use negative space checks as a habit when drawing. After drawing any object, spend 60 seconds looking at the shapes around and between its parts. Do those shapes look right? It's faster to spot errors this way than to compare the positive shapes directly.",
+      "icon": "checkmark-circle-outline"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "2-3",
+  "packId": "pack-2",
+  "exampleImage": "lesson-2-3.png",
+  "title": "Cylinder & Cone",
+  "objective": "Construct and shade a cylinder and a cone — the forms behind bottles, cans, trees, and towers.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "2-3-1",
+      "title": "Two forms, endless applications",
+      "instruction": "Cylinders and cones appear everywhere: cans, bottles, glasses, arms, legs, tree trunks, ice cream cones, rockets. Mastering these two forms and understanding how light wraps around them unlocks a huge range of things you can draw. The key difference from a sphere: cylinders and cones have flat ends (ellipses), which respond to perspective.",
+      "tip": "The ellipse at the top and bottom of a cylinder gets flatter as it moves toward your eye level (horizon) and rounder as it moves further above or below.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "2-3-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media. Set size to 6px. Tap the sliders icon at the top and set Smoothing to 20%, Opacity to 40%. We'll work lightly for construction and increase opacity for final lines.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "2-3-3",
+      "title": "Draw a cylinder — top ellipse",
+      "instruction": "In the upper half of your canvas, draw a wide, flat ellipse. This is the top opening of a cylinder. How flat the ellipse is depends on how far above your eye level the top of the cylinder is — if it's high up, the ellipse is rounder; if it's near eye level, it's almost a flat line. For now, draw a moderately flat ellipse.",
+      "tip": "Ellipses are hard. Draw several before committing. They should be smooth, symmetrical ovals — not pointy at the ends.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "2-3-4",
+      "title": "Add the sides and bottom",
+      "instruction": "Drop two vertical lines down from the left and right edges of the top ellipse — these are the sides of the cylinder. At the bottom of the sides, draw another ellipse that's the same width as the top ellipse but slightly flatter (it's closer to your eye level). The three elements — top ellipse, two vertical sides, bottom ellipse — give you a complete cylinder.",
+      "tip": "The two vertical sides should be perfectly parallel and the same length. Both ellipses should be the same width.",
+      "icon": "tablet-portrait-outline"
+    },
+    {
+      "id": "2-3-5",
+      "title": "Shade the cylinder",
+      "instruction": "With light coming from the upper left: the left side of the cylinder is lighter, the right side is darker, and the transition between them is gradual. Unlike a cube (hard edges between planes), a cylinder has a smooth gradient from light to dark. Use light parallel strokes that follow the vertical direction of the surface. Leave a thin reflected light strip at the right edge.",
+      "tip": "The core shadow on a cylinder falls just past the centre — not at the very edge. Shading the edge fully makes it look like a flat disc.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "2-3-6",
+      "title": "Draw a cone",
+      "instruction": "In the lower half of your canvas, draw a base ellipse — similar to the bottom ellipse of your cylinder. From the left and right edges of this ellipse, draw two lines that angle up and meet at a single point above the centre of the ellipse. That point is the apex of the cone. You've built a cone.",
+      "tip": "Make sure the apex is directly above the centre of the base ellipse, not offset to one side — unless you want a tilted cone.",
+      "icon": "triangle-outline"
+    },
+    {
+      "id": "2-3-7",
+      "title": "Shade the cone",
+      "instruction": "The cone shades similarly to a sphere on its sides and a cylinder at its base. With light from the upper left: shade the right side darker, leave the left lighter, and use strokes that radiate from the apex down toward the base — following the surface of the cone. The core shadow curves around the right side. Add a cast shadow to the right of the cone on the ground.",
+      "tip": "Strokes that follow the surface direction are crucial on a cone — if you shade with horizontal strokes it will look flat. Diagonal strokes from apex to base show the surface is tapered.",
+      "icon": "color-fill-outline"
+    },
+    {
+      "id": "2-3-8",
+      "title": "Draw a bottle using both forms",
+      "instruction": "Now combine what you've learned: draw a simple bottle. The body is a cylinder. The neck is a narrower cylinder. The shoulder (where body meets neck) can be a truncated cone. The mouth opening is a small ellipse at the top. Sketch it lightly first, then add a new layer and draw final lines over the top.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer for final lines → increase Opacity to 100% on sliders icon",
+      "icon": "wine-outline"
+    },
+    {
+      "id": "2-3-9",
+      "title": "Review",
+      "instruction": "Compare your cylinder and cone. Does the shading on each feel like a curved surface rather than a flat plane? The test is: can you see the form turning away from you at the edges? If the shaded side looks like a dark stripe stuck onto a flat shape, your gradient needs to be smoother — build up tone in more passes rather than one heavy layer.",
+      "icon": "eye-outline"
+    }
+  ]
+}

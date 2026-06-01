@@ -1,0 +1,73 @@
+{
+  "id": "5-4",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-4.jpg",
+  "title": "Nose & Mouth",
+  "objective": "Draw the nose and mouth using underlying 3D form rather than surface outlines.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "5-4-1",
+      "title": "The most simplified features",
+      "instruction": "The nose and mouth are the features most commonly over-detailed by beginners. Real noses and mouths have enormous variety but are made of simple underlying forms. The nose is a wedge with a ball at the tip and two smaller balls at the nostrils. The mouth is a cylinder wrapped around the front of the jaw. Learning the form first prevents the overworked, uncertain marks that come from drawing surface texture before understanding structure.",
+      "tip": "When in doubt, simplify. A nose with four well-placed marks reads better than a nose with fifteen confused ones.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "5-4-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 20%, Opacity 60%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 60%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-4-3",
+      "title": "The nose as a wedge and ball",
+      "instruction": "Draw the nose in three parts:\n\n1. The bridge — a narrow wedge dropping from between the brows down to the tip\n2. The tip — a rounded ball where the bridge widens\n3. The nostrils — two smaller rounded forms attached to either side of the tip ball\n\nDon't outline the whole nose — draw only the shadow shapes and the nostril openings. The lit areas should have no outlines at all.",
+      "tip": "Drawing a complete outline around the nose is the most common nose-drawing mistake. In real life, the lit side of the nose blends into the face — there's no line there. Lines create cartoons.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "5-4-4",
+      "title": "Shade the nose with form",
+      "instruction": "With light from the upper left: shade the right side of the bridge (shadow), the underside of the tip (shadow — this is usually the darkest area of the nose), and the underside of the nostril wings. Leave the left side of the bridge, the top of the tip, and the narrow highlighted ridge completely light. The cast shadow from the nose falls onto the upper lip area below.",
+      "tip": "The darkest value on the nose is usually inside the nostril openings — near black. The second darkest is the shadow under the tip. Everything else is relatively light.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "5-4-5",
+      "title": "The mouth as a cylinder",
+      "instruction": "The mouth wraps around the cylindrical front of the jaw. This means: the corners of the mouth curve away from you and recede slightly. The centre of the lips is closest to you. Draw the basic cylinder of the mouth area first: a horizontal oval in cross-section, with the lips sitting on its front face.",
+      "tip": "Artists who draw the mouth as a flat shape always end up with mouths that look pasted onto the face. The cylindrical structure underneath is what makes mouths read as part of the head.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "5-4-6",
+      "title": "Draw the lips",
+      "instruction": "The upper lip has three lobes: a central M-shape (the cupid's bow) flanked by two fuller lobes. The lower lip is a single, fuller curved form — like a pillow. The centre line where lips meet has a subtle S-curve. Draw all three lip volumes as simple rounded forms first, then add the dividing line. The upper lip is usually in shadow (it faces downward), the lower lip is usually lit (it faces upward toward the light).",
+      "tip": "The upper lip's M-shape (cupid's bow) is often drawn too sharply. In most real faces it's a gentle, subtle M — not a dramatic double peak.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "5-4-7",
+      "title": "Shade the mouth",
+      "instruction": "With light from the upper left: the upper lip is in shadow (medium dark), the lower lip is lit (light to mid). The corners of the mouth are darker — they recede. The dark line between the lips is your darkest mark at the mouth. Below the lower lip there's usually a subtle shadow (the mentolabial fold) and below that the chin catches light again.",
+      "tip": "Never outline the entire lower lip. The lower lip catches light and has no hard lower edge — it fades into the chin. Only shade the shadow below it.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "5-4-8",
+      "title": "Place nose and mouth on a face",
+      "instruction": "Take a head construction from Lesson 5-1. Add the nose and mouth using everything from this lesson. Use the alignment lines from Lesson 5-2: nose base at the 2/3 mark, nostril width equals inner eye spacing, mouth corners aligned with the inner irises. Draw lightly — no outlines on lit areas — and shade with form, not line.",
+      "tip": "The best test of a well-drawn nose and mouth: cover the eyes with your finger. Does the lower face still read correctly on its own? If yes, the proportions and shading are working independently.",
+      "icon": "person-outline"
+    },
+    {
+      "id": "5-4-9",
+      "title": "Practise variety",
+      "instruction": "Draw five different nose shapes: a button nose, a Roman nose, a broad flat nose, a narrow pointy nose, a turned-up nose. Then five different mouth shapes: thin lips, full lips, wide mouth, small mouth, downturned corners. Same underlying structure (wedge-ball for nose, cylinder-lobes for mouth) — only the proportions and curves change.",
+      "icon": "copy-outline"
+    }
+  ]
+}

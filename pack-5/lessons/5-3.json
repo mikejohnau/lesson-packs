@@ -1,0 +1,73 @@
+{
+  "id": "5-3",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-3.jpg",
+  "title": "Eyes",
+  "objective": "Draw convincing eyes by understanding their underlying spherical structure and key proportional elements.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "5-3-1",
+      "title": "The eye is a sphere",
+      "instruction": "The eye is not a flat almond shape — it's a sphere (the eyeball) partially covered by two curved lids. The eyelids wrap around the front of the sphere; the lids have thickness; the pupil and iris are on the surface of the sphere. Understanding the spherical structure underneath is what separates eyes that look three-dimensional from eyes that look like flat graphic shapes.",
+      "tip": "Whenever you draw an eye, visualise the sphere underneath first. This mental model automatically makes the lid curves, iris shape, and shading fall into the right places.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "5-3-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 20%, Opacity 60%. We'll build up from light construction to final lines.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 20%, Opacity 60%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-3-3",
+      "title": "Draw the eyeball sphere",
+      "instruction": "Draw a small circle — this is the eyeball. Its diameter is roughly equal to one eye-width from your proportion work. This is your construction base. Everything else sits on or in front of this sphere.",
+      "tip": "Drawing the full eyeball circle even though most of it is hidden is important — it tells you exactly where the iris curves, where the lid wraps, and where shadows fall.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "5-3-4",
+      "title": "Add the eyelids",
+      "instruction": "Draw the upper eyelid as a curved line that cuts across the top portion of the eyeball — it should arc more sharply near the outer corner. The lower eyelid is a much gentler curve across the lower portion. The upper lid is always darker and heavier than the lower lid — it casts a shadow down onto the eyeball. The corners where lids meet are called the canthi: the inner canthus has a small pink tear duct bump.",
+      "tip": "The upper lid covers roughly the top third of the iris. If you can see the full circle of the iris, the eye reads as surprised or alarmed. Normal eyes have the upper lid just touching or slightly covering the top of the iris.",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "5-3-5",
+      "title": "Draw the iris and pupil",
+      "instruction": "Inside the eyeball sphere, draw the iris as a circle — it should be slightly cut off at the top by the upper eyelid and visible in full at the bottom. Draw the pupil as a smaller circle in the centre of the iris. The iris has a distinct inner edge (the pupil boundary) and an outer edge (the limbus). Leave a white highlight spot — a small dot of white canvas — near the top of the pupil. This is the catch light and it brings the eye to life.",
+      "tip": "The catch light should be in the same position in both eyes — it reflects the same light source. Catch lights in different positions in each eye make a face look unsettling.",
+      "icon": "radio-button-on-outline"
+    },
+    {
+      "id": "5-3-6",
+      "title": "Add depth and shadow",
+      "instruction": "Shade the iris with dark tone around the outer edge (the limbus ring) and lighter in the middle. Fill the pupil near-black, leaving the catch light white. Add a shadow under the upper eyelid on the top of the iris — the lid casts a shadow onto the eyeball surface. This shadow is crucial: without it, the eye looks flat. With it, the eye sits in the socket.",
+      "tip": "The shadow under the upper lid falls on the iris and the white of the eye (sclera) to each side. It's one of the most important details in making eyes look real.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "5-3-7",
+      "title": "Add eyelashes and the brow",
+      "instruction": "Upper eyelashes grow from the lid edge and curve upward and outward — they're not parallel sticks, they fan out. Draw them as groups, not individual hairs. Lower lashes are shorter and sparser. Add the eyebrow above — it follows the brow ridge bone, arching higher toward the outer portion. The brow starts above the inner canthus and ends above the outer canthus.",
+      "tip": "Eyelashes should be drawn as a mass with a few individual hairs, not as a row of identical lines. Think of the overall shape and texture, not each lash individually.",
+      "icon": "brush-outline"
+    },
+    {
+      "id": "5-3-8",
+      "title": "Draw a pair of eyes",
+      "instruction": "Draw a pair of eyes on a face construction from Lesson 5-1. The most common pairing mistake: the eyes are drawn separately and end up at different heights or sizes. Use the brow line and the five-eye grid as your alignment tool — both eyes must sit on the same horizontal line, and the gap between them must equal one eye-width.",
+      "tip": "Draw both eyes simultaneously, alternating between them rather than finishing one completely before starting the other. This keeps them proportionally linked.",
+      "icon": "people-outline"
+    },
+    {
+      "id": "5-3-9",
+      "title": "Vary the eye shape",
+      "instruction": "Draw four more eyes with different shapes: almond-shaped, hooded (heavy lid), wide-set, deep-set. The structural rules (sphere underneath, lid wrapping around it, shadow from upper lid) stay the same — only the lid curve and proportions change. Eye shape is one of the most powerful tools in creating distinctive faces.",
+      "icon": "copy-outline"
+    }
+  ]
+}

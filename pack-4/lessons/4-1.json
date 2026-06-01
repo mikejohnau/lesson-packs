@@ -1,0 +1,66 @@
+{
+  "id": "4-1",
+  "packId": "pack-4",
+  "exampleImage": "lesson-4-1.jpg",
+  "title": "Where Does Light Come From?",
+  "objective": "Understand the types of light sources and how their position determines shadow direction and quality.",
+  "estimatedMinutes": 15,
+  "steps": [
+    {
+      "id": "4-1-1",
+      "title": "Light is everything",
+      "instruction": "You don't draw objects — you draw how light falls on objects. A sphere in flat lighting looks like a circle. The same sphere under directional light looks three-dimensional. Every decision you make about shading flows from one question: where is the light coming from? This lesson answers that question in depth.",
+      "tip": "Professional artists establish their light source before making a single shading mark. It's not an afterthought — it's the foundation.",
+      "icon": "sunny-outline"
+    },
+    {
+      "id": "4-1-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 6px, Smoothing 20%, Opacity 100%. This pack is about tone — work at full opacity throughout.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 6px → sliders icon → Smoothing 20%, Opacity 100%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "4-1-3",
+      "title": "Directional light",
+      "instruction": "The most common light source in art is directional light — a single, distant source like the sun or a lamp across the room. It casts parallel shadows, creates a clear lit side and shadow side on every object, and has consistent shadow direction across the whole scene. Draw a simple sphere and mark your light source with an X above and to the left. Every shadow in this lesson will flow from that X.",
+      "tip": "The further away a light source is, the more parallel and consistent its shadows. The sun is so far away that its shadows are almost perfectly parallel everywhere.",
+      "icon": "sunny-outline"
+    },
+    {
+      "id": "4-1-4",
+      "title": "Point light",
+      "instruction": "A point light (candle, bare bulb) radiates in all directions from a single nearby point. Shadows fan outward from the object away from the light rather than running parallel. Draw two simple cylinders side by side under a point light placed between them. Notice how the shadows diverge — pointing away from the light source in opposite directions.",
+      "tip": "Point lights create dramatic, high-contrast lighting. The closer the object is to the light, the sharper and harder the shadow edge. Farther away = softer edge.",
+      "icon": "flashlight-outline"
+    },
+    {
+      "id": "4-1-5",
+      "title": "Ambient and diffuse light",
+      "instruction": "On an overcast day, light comes from the whole sky — no single direction. This is ambient or diffuse light. It produces very soft or no shadows, low contrast, and subtle gradients. Objects still have light and shadow sides (the sky above is still brighter than the ground below), but transitions are very gradual. Draw a sphere under ambient light — almost no strong shadow, just a very gentle tone difference.",
+      "tip": "Overcast light is beautiful for portraits because it's flattering — no harsh shadows. It's less useful for showing form, because form is revealed by contrast.",
+      "icon": "cloud-outline"
+    },
+    {
+      "id": "4-1-6",
+      "title": "Light angle determines shadow length",
+      "instruction": "The angle of the light determines shadow length. Light coming from almost overhead (high angle) casts short shadows directly below objects. Light from a low angle (like the setting sun) casts long shadows stretching away horizontally. Draw a simple box three times: once with a light source high above (short shadow), once from the side (medium shadow), once from a low angle (long shadow).",
+      "tip": "Morning and evening light (low angle) is dramatically more interesting than midday overhead light. This is why photographers talk about the \"golden hour\".",
+      "icon": "time-outline"
+    },
+    {
+      "id": "4-1-7",
+      "title": "Backlight and rim light",
+      "instruction": "When the light source is behind the object (backlight), the front of the object is in shadow and you see a bright rim around its edges — called a rim light or halo effect. This is a powerful dramatic technique. The object's form is mostly dark, but the bright rim clearly defines its silhouette. Draw a sphere with light coming from directly behind it — the face is dark, but a thin bright edge traces its outline.",
+      "tip": "Rim lighting is widely used in cinema, character art, and product photography to make subjects \"pop\" from dark backgrounds.",
+      "icon": "radio-button-on-outline"
+    },
+    {
+      "id": "4-1-8",
+      "title": "Choose a light and commit",
+      "instruction": "For every drawing you do from here on, your first decision is: where is the light? Single directional light from upper left is the standard starting point — it's easy to read and works for almost any subject. Mark it on your canvas before you shade anything. The habit of committing to a light source before drawing is what separates consistent, readable shading from guesswork.",
+      "icon": "checkmark-circle-outline"
+    }
+  ]
+}

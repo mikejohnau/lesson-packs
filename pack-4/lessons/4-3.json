@@ -1,0 +1,73 @@
+{
+  "id": "4-3",
+  "packId": "pack-4",
+  "exampleImage": "lesson-4-3.jpg",
+  "title": "Shading a Sphere",
+  "objective": "Apply the full five-value system to shade a sphere with convincing light, shadow, and reflected light.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "4-3-1",
+      "title": "The sphere revisited",
+      "instruction": "You drew a sphere in Pack 2, but the focus was construction. Now the focus is shading — applying values accurately to make the sphere look like a real, three-dimensional ball sitting in light. This lesson introduces every shading element you'll use for the rest of your drawing life: highlight, light, mid-tone, core shadow, reflected light, and cast shadow.",
+      "tip": "The sphere is the best form to learn shading on because it has no hard edges — every value transition is gradual. Master the sphere and cube shading, and you can shade anything.",
+      "icon": "ellipse-outline"
+    },
+    {
+      "id": "4-3-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 8px, Smoothing 25%, Opacity 100%. Draw a large circle using Snap to Shape (draw circle, hold stylus still at end) — roughly 700px across. Your light source is upper left.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 8px → sliders icon → Smoothing 25% → draw circle → hold stylus still → Snap to Shape",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "4-3-3",
+      "title": "Map the five zones",
+      "instruction": "Before shading, lightly label the five value zones inside your circle:\n\n1. Highlight — upper left, near the light\n2. Light — large area surrounding the highlight\n3. Mid-tone — the transition zone, centre of the sphere\n4. Core shadow — a curved band on the lower right\n5. Reflected light — a thin strip at the very edge of the shadow side\n\nThis mapping step prevents you from shading randomly.",
+      "tip": "The reflected light strip is the most commonly forgotten element. It's caused by light bouncing off the surface below the sphere back up onto its shadow side.",
+      "icon": "map-outline"
+    },
+    {
+      "id": "4-3-4",
+      "title": "Shade the core shadow first",
+      "instruction": "Start with the darkest area — the core shadow. Using medium-heavy pressure, shade a curved band in the lower-right portion of the sphere. Use circular strokes that follow the curve of the surface. The core shadow should be your darkest tone on the sphere itself (value 4–5 on your scale). Leave a thin strip unpainted at the very rightmost edge — that's where reflected light will go.",
+      "tip": "Starting with the darkest tone first gives you an anchor. Everything else in the drawing is relative to this darkest point.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "4-3-5",
+      "title": "Build the mid-tone",
+      "instruction": "Using lighter pressure, shade the mid-tone zone — the large central area of the sphere. This should be a medium grey (value 3). Blend it gradually into the edge of your core shadow so there's no hard line between them. Use many light overlapping strokes rather than one heavy pass. The transition from mid-tone to core shadow should be smooth.",
+      "tip": "Use a lighter touch as you move from the dark zone into the mid-tone. Don't try to do it in one stroke — build up in multiple passes.",
+      "icon": "color-fill-outline"
+    },
+    {
+      "id": "4-3-6",
+      "title": "Add the light zone and leave the highlight",
+      "instruction": "Shade the light zone with very light pressure — a pale grey (value 2). Blend it gradually into the mid-tone. Leave the highlight zone completely untouched — pure white paper (or in Fresco, the white canvas). The contrast between the untouched highlight and the surrounding light-grey is what makes the sphere look glossy and lit.",
+      "tip": "Resist the urge to shade the highlight zone lightly. Leave it completely white. You can always darken it later, but erasing back to pure white in Fresco is trickier than leaving it untouched.",
+      "icon": "sunny-outline"
+    },
+    {
+      "id": "4-3-7",
+      "title": "Add reflected light",
+      "instruction": "Return to the edge of the core shadow — the thin strip you left unpainted. Shade it very lightly, making it lighter than the core shadow but darker than the mid-tone. This is reflected light — value 3–4. It should be subtle. If it's too light, the sphere looks like it has two light sources. If it's missing entirely, the sphere looks cut out rather than rounded.",
+      "tip": "Reflected light is always darker than the mid-tone on the lit side. A common mistake is making it too bright, which destroys the sense of a single light source.",
+      "icon": "radio-button-on-outline"
+    },
+    {
+      "id": "4-3-8",
+      "title": "Add the cast shadow",
+      "instruction": "Below the sphere, draw a cast shadow: an ellipse shape that is darkest immediately under the sphere (almost black) and fades to light as it extends away. The shadow extends to the lower right — opposite the upper-left light. Use heavy pressure for the near edge and feather it out with light strokes for the far edge.",
+      "tip": "The cast shadow anchors the sphere to the surface. Without it, the sphere appears to float. With it, the sphere feels grounded and physical.",
+      "icon": "tablet-landscape-outline"
+    },
+    {
+      "id": "4-3-9",
+      "title": "Review",
+      "instruction": "Squint at your sphere. Can you see all five value zones? Does the surface feel curved — like a ball, not a disc? The test: cover the cast shadow. Does the sphere still look 3D? Now uncover it. Does it settle into the scene? Both should be true. If the sphere looks flat, your value range is too narrow — push the darks darker and leave the highlight brighter.",
+      "icon": "eye-outline"
+    }
+  ]
+}

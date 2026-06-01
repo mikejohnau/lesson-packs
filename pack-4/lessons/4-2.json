@@ -1,0 +1,67 @@
+{
+  "id": "4-2",
+  "packId": "pack-4",
+  "exampleImage": "lesson-4-2.jpg",
+  "title": "Value Scale",
+  "objective": "Build a value scale from white to black and learn to identify and match tones in any subject.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "4-2-1",
+      "title": "What is value?",
+      "instruction": "Value is the lightness or darkness of a tone — completely separate from colour. A bright red and a dark blue might look very different, but if you photograph them in black and white, they might be identical in value. In drawing, value is everything: it's what creates the illusion of light, form, and depth. Learning to see and control value is the single most high-impact skill in all of shading.",
+      "tip": "Squinting your eyes at any scene blurs colour and detail, leaving only value. Practise squinting whenever you're trying to identify the tones in a subject.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "4-2-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 10px, Smoothing 20%, Opacity 100%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 10px → sliders icon → Smoothing 20%, Opacity 100%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "4-2-3",
+      "title": "Draw a 9-step value scale",
+      "instruction": "Draw a row of nine equal rectangles across your canvas. Leave the first one completely white (no marks). Fill the last one as dark as you can get with heavy pressure and multiple passes. Now fill the remaining seven squares with evenly spaced steps from near-white to near-black. Each step should be noticeably different from the ones beside it, but the jumps should feel equal. This is your value scale.",
+      "tip": "The hardest squares to get right are the mid-values — squares 4, 5, and 6. Most people cluster too many values in the dark zone and not enough in the lights. Aim for even distribution.",
+      "icon": "reorder-four-outline"
+    },
+    {
+      "id": "4-2-4",
+      "title": "Controlling value with pressure",
+      "instruction": "With Graphite, the primary control over value is pressure. Very light pressure = very light tone. Maximum pressure = dark tone. But there's a ceiling — even at full pressure, a single pass of Graphite won't reach true black. To get very dark values, build up multiple layers of strokes. Practice: draw a 3cm square and try to get it as close to true black as possible using repeated overlapping strokes.",
+      "tip": "Never press so hard you gouge the screen or create a scratchy texture. Build darkness through multiple medium-pressure passes rather than one brutal heavy pass.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "4-2-5",
+      "title": "Controlling value with opacity",
+      "instruction": "A second way to control value in Fresco is brush opacity. A single stroke at 30% opacity will be lighter than the same stroke at 100% opacity. This is especially useful for building gentle gradients — use low opacity and build up slowly. Tap the sliders icon at the top and experiment with opacity settings from 20% to 100%, making small strokes and comparing the tones.",
+      "frescoHint": "Top of screen → sliders icon → Opacity → adjust and compare strokes at different settings",
+      "tip": "Using low opacity with many passes lets you build tone very gradually — this is how you get smooth gradients. High opacity with few passes gives more graphic, decisive marks.",
+      "icon": "options-outline"
+    },
+    {
+      "id": "4-2-6",
+      "title": "Match values from a reference",
+      "instruction": "Import a black and white photograph onto the canvas — a portrait or a simple object. Add a new layer on top. Look at the photo and identify five distinct value zones: highlight, light, mid-tone, dark, and shadow. For each zone, mark a small square on your layer with a tone that matches what you see. This is value matching — the skill that makes drawings look accurate rather than approximate.",
+      "frescoHint": "Title Bar → import icon → Import and place → Camera Roll → Layers → new layer → match values",
+      "icon": "image-outline"
+    },
+    {
+      "id": "4-2-7",
+      "title": "The five-value system",
+      "instruction": "Most successful drawings use five distinct value groups rather than a full nine-step scale: 1) Highlight (near white), 2) Light (light grey), 3) Mid-tone (middle grey), 4) Shadow (dark grey), 5) Core shadow / dark accent (near black). Simplifying to five values keeps drawings readable and prevents overworking. Look at your reference photo and try to group every tone into one of these five buckets.",
+      "tip": "When in doubt, simplify. A drawing with five clear, distinct values reads better than a drawing with fifteen similar values that blend into grey mush.",
+      "icon": "list-outline"
+    },
+    {
+      "id": "4-2-8",
+      "title": "Review your value scale",
+      "instruction": "Return to your nine-step scale. Squint at it. Do all nine steps read as clearly different? Is the progression smooth and even? Is your darkest square genuinely dark, and your lightest genuinely light? A well-controlled value scale is worth practising regularly — it's a warmup exercise used by illustrators and fine artists at all levels.",
+      "icon": "eye-outline"
+    }
+  ]
+}

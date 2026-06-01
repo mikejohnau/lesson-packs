@@ -1,0 +1,66 @@
+{
+  "id": "3-6",
+  "packId": "pack-3",
+  "exampleImage": "lesson-3-6.jpg",
+  "title": "Drawing a Street",
+  "objective": "Apply two-point perspective to draw an exterior street scene with buildings, footpath, and depth.",
+  "estimatedMinutes": 25,
+  "steps": [
+    {
+      "id": "3-6-1",
+      "title": "From interior to exterior",
+      "instruction": "The room in Lesson 3-5 used one-point perspective because you were looking straight at the back wall. A street scene is different — you're usually looking at buildings at an angle, with the street receding into the distance. This calls for two-point perspective. The principles are the same; the setup has two VPs instead of one.",
+      "tip": "Street scenes are excellent perspective training because they have many parallel sets of lines — all the buildings along one side share the same VPs.",
+      "icon": "map-outline"
+    },
+    {
+      "id": "3-6-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas, but this time use a landscape orientation if available, or work with the square canvas in a widescreen crop. Select Graphite from Dry Media at 5px, Smoothing 15%, Opacity 40%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "3-6-3",
+      "title": "Place the horizon and two VPs",
+      "instruction": "Draw a horizon line roughly one-third from the top of the canvas — this represents standing eye level on a street. Place VP1 to the far left (on or just off the canvas edge) and VP2 far to the right. A wide VP separation gives a natural-looking street scene with minimal distortion.",
+      "tip": "For a street scene, the horizon is usually the height of a person's eyes — roughly 1.6–1.7m off the ground. Buildings will tower above this line significantly.",
+      "icon": "git-branch-outline"
+    },
+    {
+      "id": "3-6-4",
+      "title": "Draw the first building corner",
+      "instruction": "Draw a tall vertical line near the centre-left of the canvas — this is the nearest front corner of the first building. From the top of this line, draw one edge to VP1 (the roofline going left) and one to VP2 (the roofline going right). From the base, draw matching edges to VP1 and VP2. These are the building's two visible walls.",
+      "tip": "In a street scene, buildings usually extend above the top of the canvas. Don't be afraid to let the building go off the top edge — it makes it feel taller.",
+      "icon": "business-outline"
+    },
+    {
+      "id": "3-6-5",
+      "title": "Add more buildings",
+      "instruction": "Add two or three more buildings receding down the street to the right. Each building gets its own front vertical edge, but all their horizontal edges converge to the same VP2 (since they're all facing the same direction). The buildings get smaller and closer together as they approach VP2 — this compression is what creates depth.",
+      "tip": "Buildings on the same side of a street all share the same VPs — they're just shifted along the horizon. Buildings on the opposite side of the street may have different VPs if the street curves.",
+      "icon": "business-outline"
+    },
+    {
+      "id": "3-6-6",
+      "title": "Add windows and doors",
+      "instruction": "Add windows and doors to the buildings. On each building face, windows are equally spaced — but in perspective, the spacing compresses as they recede. The bottom of each window aligns to a line going to the VP; the top aligns to another. Vertical elements (window height, door height) remain vertical.",
+      "tip": "A quick trick for evenly-spaced windows in perspective: draw the first window, draw a diagonal from the top-far corner to the bottom-near corner extended, and where it crosses the middle height of the wall gives you the next window position.",
+      "icon": "apps-outline"
+    },
+    {
+      "id": "3-6-7",
+      "title": "Add the street and footpath",
+      "instruction": "Add the road and footpath in the foreground. The kerb edge, road markings, and footpath edges all converge to VP2 (the same VP as the building faces on that side of the street). The road occupies the lower portion of the canvas. Add a few perspective lines for road markings to reinforce the depth.",
+      "icon": "navigate-outline"
+    },
+    {
+      "id": "3-6-8",
+      "title": "Final lines and review",
+      "instruction": "Add a new layer and draw final clean lines over your construction sketch at full opacity. Then hide the construction layers. Does the street feel like you could walk down it? Are the buildings getting smaller as they recede? Does the road feel like it stretches away from you? A good street scene pulls the eye deep into the picture.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer → sliders icon → Opacity → 100% → draw finals → hide construction layers",
+      "icon": "eye-outline"
+    }
+  ]
+}

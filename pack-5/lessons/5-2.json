@@ -1,0 +1,67 @@
+{
+  "id": "5-2",
+  "packId": "pack-5",
+  "exampleImage": "lesson-5-2.jpg",
+  "title": "Face Proportions",
+  "objective": "Learn the standard proportional relationships between facial features — and how to break them for character.",
+  "estimatedMinutes": 18,
+  "steps": [
+    {
+      "id": "5-2-1",
+      "title": "Proportions are the foundation",
+      "instruction": "You can draw beautiful individual eyes, a well-shaped nose, and a convincing mouth — and still have the face look wrong because the proportions between them are off. Proportion is the relationship between features: how far apart the eyes are, where the nose sits, how wide the mouth is. This lesson teaches the standard proportional rules so you can both apply them and deliberately break them.",
+      "tip": "Learning the rules is not about drawing everyone the same. It's about having a reliable baseline. Once you know where the average is, you can make informed decisions about how to deviate from it.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "5-2-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 15%, Opacity 50%. Draw one large head construction from Lesson 5-1 in the centre of the canvas.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 50%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "5-2-3",
+      "title": "Eye width and spacing",
+      "instruction": "The classic rule: the face is five eyes wide at the eye line. This means there's roughly one eye-width of space between the eyes, and one eye-width from each eye to the edge of the face. Draw five equal rectangles across your face at the eye line to test this. Your eyes occupy slots 2 and 4; gaps and edges occupy slots 1, 3, and 5.",
+      "tip": "Eyes that are too close together read as shifty or strange. Eyes too far apart read as alien or cartoonish. The five-eye rule gives you the believable middle ground.",
+      "icon": "eye-outline"
+    },
+    {
+      "id": "5-2-4",
+      "title": "Nose width and position",
+      "instruction": "The base of the nose (the nostrils) is roughly as wide as the gap between the eyes (one eye-width). The nose base sits at the 2/3 mark from brow to chin. The nose bridge begins between the eyes at the brow line. Draw simple nose placement lines: a horizontal line at the 2/3 mark for the nostril base, and two vertical lines dropped from the inner corners of the eyes to mark the nostril width.",
+      "tip": "The vertical lines from the inner eye corners are one of the most useful alignment tools in face drawing. They tell you where the nose, the cupid's bow, and the corners of the mouth should sit.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "5-2-5",
+      "title": "Mouth width and position",
+      "instruction": "The mouth sits roughly one-third of the way between the nose base and the chin. Its width: the corners of the mouth align roughly with the inner edge of the irises (the coloured part of the eye). Mark these alignment lines on your head construction. The distance from the nose base to the mouth is about half the distance from the mouth to the chin.",
+      "tip": "The mouth is the most expressive feature, but its position is often drawn too high (cramming it too close to the nose) or too wide. The iris-alignment rule keeps it proportional.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "5-2-6",
+      "title": "Ear position",
+      "instruction": "The ear sits on the side of the head, roughly between the brow line and the nose base — spanning that same middle third. The top of the ear aligns with the brow; the bottom of the ear aligns with the nose base. From the front view, ears are barely visible — just the outer rim. From a three-quarter view they become a significant landmark.",
+      "tip": "Ears are commonly placed too low. Use the brow-to-nose-base span as your guide — the ear exactly fills that vertical range.",
+      "icon": "ear-outline"
+    },
+    {
+      "id": "5-2-7",
+      "title": "Breaking the proportions for character",
+      "instruction": "Now draw three more heads and deliberately vary the proportions:\n\n1. Eyes set wider apart (a more open, trusting look)\n2. A longer lower face (stronger, older look)\n3. A shorter, rounder face with larger eyes (younger, softer look)\n\nKeep the changes deliberate and controlled — you're designing, not making mistakes.",
+      "tip": "Character design is largely about controlled proportion variation. Anime uses enormous eyes; caricature exaggerates dominant features. Both work because the artist understood the baseline first.",
+      "icon": "people-outline"
+    },
+    {
+      "id": "5-2-8",
+      "title": "Review with a reference",
+      "instruction": "Import a photograph of a face onto your canvas. Add a new layer and draw the alignment lines: brow line, nose base, mouth position, five-eye grid, inner-eye vertical lines. Do the face's features land approximately where the rules predict? Note where they deviate — that deviation is what makes this person's face distinctive.",
+      "frescoHint": "Title Bar → import icon → Import and place → Camera Roll → Layers → new layer → draw alignment lines over photo",
+      "icon": "image-outline"
+    }
+  ]
+}

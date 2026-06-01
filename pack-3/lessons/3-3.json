@@ -1,0 +1,62 @@
+{
+  "id": "3-3",
+  "packId": "pack-3",
+  "exampleImage": "lesson-3-3.jpg",
+  "title": "Vanishing Points",
+  "objective": "Understand what vanishing points are, why they work, and how to use them accurately.",
+  "estimatedMinutes": 15,
+  "steps": [
+    {
+      "id": "3-3-1",
+      "title": "Why lines converge",
+      "instruction": "Stand on a straight road and look into the distance. The two edges of the road appear to meet at a point on the horizon — even though they're parallel. This apparent convergence is perspective. It happens because objects appear smaller the further away they are. Vanishing points are simply where parallel lines appear to meet when extended to the horizon.",
+      "tip": "Vanishing points are a perceptual phenomenon, not a physical one. The road edges never actually meet — they just appear to from your viewpoint.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "3-3-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 15%, Opacity 40%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "3-3-3",
+      "title": "Every set of parallel lines has its own VP",
+      "instruction": "This is the key rule: every set of parallel lines in 3D space shares one vanishing point. A box has three sets of parallel lines (left-right, up-down, front-back), so it has up to three vanishing points. A city block has many sets of parallel lines — but lines running in the same direction all share the same VP. Draw a horizon line and practice this: draw three different sets of parallel lines, each set converging to its own point on the horizon.",
+      "tip": "Parallel lines that run perfectly horizontal and perpendicular to you don't converge — they stay horizontal. Only lines that run away from you (into depth) converge to a VP.",
+      "icon": "git-merge-outline"
+    },
+    {
+      "id": "3-3-4",
+      "title": "VPs always sit on the horizon",
+      "instruction": "With one exception (three-point perspective, Lesson 3-7), vanishing points always sit on the horizon line. This is true even if the VP is far off the canvas. Draw a horizon line and experiment: place a VP very close to centre, then draw boxes converging to it. Then move the VP far to one side and draw boxes again. Notice how the distance of the VP from the object affects how \"deep\" the box looks.",
+      "tip": "A VP very close to the object creates extreme distortion — like a wide-angle lens. A VP far away creates a flatter, more telephoto look. Use this deliberately.",
+      "icon": "radio-button-on-outline"
+    },
+    {
+      "id": "3-3-5",
+      "title": "Off-canvas vanishing points",
+      "instruction": "Many real drawings have vanishing points that fall off the edge of the canvas — sometimes far off. To handle this: lightly extend your canvas view by zooming out in Fresco (pinch out to zoom), then place a guide dot outside the canvas area. Aim your lines at that invisible point. Alternatively, use a straight edge aligned by eye. This is a normal part of perspective drawing.",
+      "frescoHint": "Pinch outward to zoom out → canvas shrinks in view → you can now draw guide marks in the surrounding space",
+      "tip": "Off-canvas VPs are common in architectural and interior drawing. Don't try to squeeze everything onto the canvas — zoom out to work with them properly.",
+      "icon": "expand-outline"
+    },
+    {
+      "id": "3-3-6",
+      "title": "Checking your lines",
+      "instruction": "A common error is drawing receding lines that don't quite converge to the same point — they're close but not exact, creating a slightly \"bent\" feel. To check: lightly extend any receding line across the canvas. Does it land on your VP? If not, erase and redraw. The discipline of checking is what separates perspective-accurate drawings from perspective-approximate ones.",
+      "tip": "Use Fresco's ruler if needed — tap the ruler icon in the Taskbar, position it toward your VP, then draw along it for precise lines.",
+      "frescoHint": "Taskbar → ruler icon → drag ruler to aim at VP → draw along it → tap ruler icon again to hide",
+      "icon": "analytics-outline"
+    },
+    {
+      "id": "3-3-7",
+      "title": "Practise with a photograph",
+      "instruction": "Import a photo of a street, room, or building interior onto the canvas. Add a new layer on top. Draw lines extending the edges of walls, floors, and ceilings until they meet. Do they converge at a single point on the horizon? They should. This exercise calibrates your eye to spot the VP in real scenes — which makes drawing from reference much faster.",
+      "frescoHint": "Title Bar → import icon → Import and place → Camera Roll → Layers → new layer on top → trace and extend edges",
+      "icon": "image-outline"
+    }
+  ]
+}

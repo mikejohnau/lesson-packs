@@ -1,0 +1,79 @@
+{
+  "id": "2-2",
+  "packId": "pack-2",
+  "exampleImage": "lesson-2-2.png",
+  "title": "Cube Construction",
+  "objective": "Construct a 3D cube using a horizon line, two vanishing points, and simple plane shading.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "2-2-1",
+      "title": "The cube is everywhere",
+      "instruction": "Books, buildings, phones, boxes, furniture — almost every man-made object begins as a cube or rectangular box. Learning to construct one in perspective gives you the ability to draw any of them. This lesson introduces two-point perspective at a very practical level — just enough to place a believable box in space.",
+      "tip": "Don't be put off by the word \"perspective\". You're just learning one simple rule: parallel lines meet at a point on the horizon.",
+      "icon": "cube-outline"
+    },
+    {
+      "id": "2-2-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px square canvas. Select Graphite from Dry Media, size 5px, Smoothing 15%. Lower the brush opacity to 40% using the sliders icon at the top — we'll use very light lines for the construction stage.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "2-2-3",
+      "title": "Draw a horizon line",
+      "instruction": "Draw a single horizontal line across the canvas roughly one-third of the way down from the top. This is the horizon line — it represents your eye level. Objects above this line are seen from below. Objects below it are seen from above. Your cube will sit below the horizon.",
+      "tip": "In real life, the horizon is always at your eye level. Lower it for a dramatic upward view, raise it for a bird's-eye view.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "2-2-4",
+      "title": "Mark two vanishing points",
+      "instruction": "Mark a dot (VP1) on the left end of the horizon line, near the edge of the canvas. Mark another dot (VP2) on the right end. These are your vanishing points — all horizontal lines on the cube will angle toward one of these two points.",
+      "tip": "Spread the vanishing points as wide apart as possible. If they're too close together, the cube will look distorted and squeezed.",
+      "icon": "git-merge-outline"
+    },
+    {
+      "id": "2-2-5",
+      "title": "Draw the vertical front edge",
+      "instruction": "In the lower centre of the canvas, draw a short vertical line. This is the front edge of your cube — the closest edge to you, like the corner of a building. It should be a perfectly vertical stroke, not angled.",
+      "icon": "remove-outline"
+    },
+    {
+      "id": "2-2-6",
+      "title": "Add the top planes",
+      "instruction": "From the top of your vertical edge, draw a line angling toward VP1 (upper left) and another angling toward VP2 (upper right). These are the top edges of the cube. Extend them until they feel like the right length for the cube you want.",
+      "tip": "Let your stylus lead your eye to the vanishing point — don't draw to the exact dot, just aim in that direction.",
+      "icon": "trending-up-outline"
+    },
+    {
+      "id": "2-2-7",
+      "title": "Close the top and add vertical edges",
+      "instruction": "Add a vertical line down from where the left top-plane line ends (the back-left corner) and another from the right top-plane line (the back-right corner). Then draw a line from the bottom of each of these vertical edges back toward VP2 and VP1 respectively to close the bottom of the cube.",
+      "tip": "If lines aren't meeting up, the most common cause is that your lines aren't truly aiming at the vanishing points. Lightly extend the lines back to check.",
+      "icon": "cube-outline"
+    },
+    {
+      "id": "2-2-8",
+      "title": "Shade the three planes",
+      "instruction": "Add a new layer in the Layers panel for your shading. With light at the upper left: the top face is the lightest (leave it near-white), the left face is mid-tone (light hatching), and the right face is the darkest (heavier hatching). These three values are what make the cube read as a 3D object rather than a flat hexagon.",
+      "frescoHint": "Taskbar → Layers → tap + → new layer above construction lines → shade each face",
+      "tip": "Three distinct values — light, mid, dark — is the minimum you need for a convincing 3D form. More complexity comes later.",
+      "icon": "contrast-outline"
+    },
+    {
+      "id": "2-2-9",
+      "title": "Draw a second cube",
+      "instruction": "Draw a second cube somewhere else on the canvas using the same horizon line and vanishing points. Make it a different size — smaller and further from the viewer, or larger and closer. Notice how both cubes feel like they exist in the same space because they share the same horizon and vanishing points.",
+      "icon": "copy-outline"
+    },
+    {
+      "id": "2-2-10",
+      "title": "Review",
+      "instruction": "Look at both cubes. Are the horizontal lines on each face actually aiming at the vanishing points? Do the three shaded planes read clearly as light, mid, and dark? The most common mistake is having all three planes too close in value — push the dark side darker and leave the top lighter than feels natural.",
+      "icon": "eye-outline"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "3-7",
+  "packId": "pack-3",
+  "exampleImage": "lesson-3-7.jpg",
+  "title": "Three-Point Perspective",
+  "objective": "Add a third vanishing point to create dramatic upward or downward views of tall structures.",
+  "estimatedMinutes": 20,
+  "steps": [
+    {
+      "id": "3-7-1",
+      "title": "When vertical lines converge",
+      "instruction": "In one and two-point perspective, vertical lines stay perfectly vertical. This works fine for most scenes. But when you're looking sharply up at a tall building or down from a great height, the verticals appear to converge too — they lean in toward a third vanishing point above or below. Three-point perspective (3PP) captures this dramatic effect.",
+      "tip": "3PP is used for: skyscraper views, worm's-eye shots of buildings, bird's-eye city maps, dramatic character shots looking up. It's a power tool for impact.",
+      "icon": "bulb-outline"
+    },
+    {
+      "id": "3-7-2",
+      "title": "Set up your canvas",
+      "instruction": "Open Fresco and create a new 2048 x 2048px canvas. Select Graphite from Dry Media at 5px, Smoothing 15%, Opacity 40%.",
+      "frescoHint": "Home → Create new → 2048×2048px → Dry Media → Graphite → size 5px → sliders icon → Smoothing 15%, Opacity 40%",
+      "openFresco": true,
+      "icon": "document-outline"
+    },
+    {
+      "id": "3-7-3",
+      "title": "Place the three vanishing points",
+      "instruction": "For a worm's-eye view (looking up at a building): place VP1 to the upper left, VP2 to the upper right, and VP3 near the bottom centre of the canvas. The horizon line is now very low — you're looking up steeply. For a bird's-eye view (looking down): VP1 and VP2 are near the bottom, VP3 is near the top centre.",
+      "tip": "The three VPs form a triangle. The object you draw will sit inside this triangle. The larger the triangle, the less distorted the result.",
+      "icon": "triangle-outline"
+    },
+    {
+      "id": "3-7-4",
+      "title": "Draw a building in worm's-eye view",
+      "instruction": "Place a point in the upper-centre area of the canvas — this is the top corner of your building (the highest visible point). From this point, draw three edges: one to VP1 (upper left), one to VP2 (upper right), and one straight down toward VP3. These three lines are the top edges and one vertical edge of the building.",
+      "tip": "In 3PP, no edges are perfectly horizontal or vertical anymore. All three sets of edges converge to their respective VPs.",
+      "icon": "business-outline"
+    },
+    {
+      "id": "3-7-5",
+      "title": "Close the building faces",
+      "instruction": "From the point where your VP1 edge ends, draw a line to VP3 (vertical edge). From where your VP2 edge ends, draw another line to VP3 (the other vertical edge). Connect the bottom points with lines to VP1 and VP2 respectively. You now have a complete building seen from below, with all three sets of edges converging correctly.",
+      "tip": "The \"vertical\" edges in 3PP should angle toward VP3 slightly — they're not as dramatic as the horizontal edges unless VP3 is very close to the building.",
+      "icon": "cube-outline"
+    },
+    {
+      "id": "3-7-6",
+      "title": "Add windows and details",
+      "instruction": "Add a grid of windows on each face of the building. The grid lines follow the same VP as the face they're on: horizontal rows of windows converge to VP1 or VP2; vertical columns converge to VP3. This is what makes a skyscraper's windows look like they're curving away from you.",
+      "icon": "apps-outline"
+    },
+    {
+      "id": "3-7-7",
+      "title": "Try a bird's-eye view",
+      "instruction": "On a new canvas, flip the setup: place VP1 and VP2 high on the canvas, VP3 near the bottom. Draw the same building, but now starting from a bottom corner (the nearest point to you when looking down). The building recedes upward and to the sides. This is a classic map or aerial view perspective.",
+      "icon": "globe-outline"
+    },
+    {
+      "id": "3-7-8",
+      "title": "Review and compare",
+      "instruction": "Compare your worm's-eye and bird's-eye buildings to the 2PP box from Lesson 3-4. Notice how 3PP adds an extra dimension of drama. Worm's-eye makes structures feel imposing and powerful. Bird's-eye makes them feel small and organised. Both are valid artistic choices — the choice depends on what you want the viewer to feel.",
+      "icon": "eye-outline"
+    }
+  ]
+}
